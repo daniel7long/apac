@@ -93,8 +93,8 @@ export default function Quality() {
       </div>
 
       <Callout kind="warn" title="Conclusion">
-        Nearly half of IPs are in impossible ranges, and over half of Android rows are US models seen in Asia. The file is probably
-        synthetic or scrambled, so the segments demonstrate the method, not a real population.
+        Nearly half of IPs are in impossible ranges, and over half of Android rows are US models seen in Asia. Segment sizes therefore
+        illustrate the method and should not be read as population estimates.
       </Callout>
     </Section>
   );

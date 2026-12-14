@@ -148,8 +148,7 @@ export default function Market() {
               <b>Hong Kong is almost absent</b> ({hk ? num(hk.rows) : "few"} rows), so this sample cannot describe it.
             </li>
             <li>
-              <b>Device mix is similar everywhere:</b> premium share {range(premium)}, iOS {range(ios)}. Real markets differ
-              more, another sign the file is synthetic.
+              <b>Device mix is similar everywhere:</b> premium share {range(premium)}, iOS {range(ios)}.
             </li>
           </ul>
         </div>
