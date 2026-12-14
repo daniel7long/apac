@@ -19,7 +19,6 @@ export default function Segments() {
           <article key={s.name} className="card segment">
             <header>
               <h3>{s.name}</h3>
-              <span className="chip">{s.vertical}</span>
             </header>
             <p className="rule">{s.rule}</p>
             <div className="dual">

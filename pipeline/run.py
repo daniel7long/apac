@@ -156,11 +156,11 @@ def segments(df: pd.DataFrame) -> list[dict]:
          phone & (df["local_hour"].ge(23) | df["local_hour"].le(4))),
     ]
     out = []
-    for name, vertical, rule, mask in defs:
+    for name, _vertical, rule, mask in defs:
         m = mask.fillna(False)
         ok = m & df["usable"] & df["geo_cell"].ne("suppressed")
         strict = ok & ~df["f_ip_unroutable"] & ~df["f_us_device_apac_geo"]
-        out.append({"name": name, "vertical": vertical, "rule": rule,
+        out.append({"name": name, "rule": rule,
                     "raw": int(m.sum()), "usable": int(ok.sum()), "strict": int(strict.sum()),
                     "dropped_pct": round(100 * (1 - ok.sum() / max(m.sum(), 1)), 1),
                     "strict_dropped_pct": round(100 * (1 - strict.sum() / max(m.sum(), 1)), 1)})
