@@ -212,7 +212,7 @@ ROW_FLAG_WEIGHTS = {
 # (a score that drops half the file for one shared property has no information in it).
 FEED_FLAGS = ("ip_unroutable", "us_device_apac_geo")
 FLAG_WEIGHTS = {**ROW_FLAG_WEIGHTS, **{k: 0 for k in FEED_FLAGS}}
-SELLABLE_MIN = 70
+USABLE_MIN = 70
 
 
 def quality_score(flags: dict[str, bool]) -> int:
@@ -220,4 +220,4 @@ def quality_score(flags: dict[str, bool]) -> int:
 
 
 def tier_of(score: int) -> str:
-    return "high" if score >= 85 else "sellable" if score >= SELLABLE_MIN else "low"
+    return "high" if score >= 85 else "usable" if score >= USABLE_MIN else "low"

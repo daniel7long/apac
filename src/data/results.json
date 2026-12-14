@@ -9,7 +9,7 @@
   "countries": 10,
   "time_zones": 16,
   "k": 50,
-  "sellable_min": 70,
+  "usable_min": 70,
   "ts_collision_rows": 6325,
   "max_rows_same_second": 5,
   "coordinate_decimals": {
@@ -44,7 +44,7 @@
    "rows": 98091
   },
   {
-   "step": "Quality score at least 70 (sellable)",
+   "step": "Quality score at least 70 (usable)",
    "rows": 98061
   },
   {
@@ -116,7 +116,7 @@
  "tiers": {
   "high": 96515,
   "low": 1939,
-  "sellable": 1546
+  "usable": 1546
  },
  "score_hist": {
   "bins": [
@@ -147,7 +147,7 @@
    "ios_pct": 3.7,
    "premium_pct": 26.9,
    "budget_pct": 14.4,
-   "sellable_pct": 98.1,
+   "usable_pct": 98.1,
    "top_cities": [
     {
      "city": "Tokyo",
@@ -198,7 +198,7 @@
    "ios_pct": 3.7,
    "premium_pct": 27.0,
    "budget_pct": 14.3,
-   "sellable_pct": 98.0,
+   "usable_pct": 98.0,
    "top_cities": [
     {
      "city": "Jakarta",
@@ -249,7 +249,7 @@
    "ios_pct": 3.7,
    "premium_pct": 27.9,
    "budget_pct": 13.9,
-   "sellable_pct": 98.0,
+   "usable_pct": 98.0,
    "top_cities": [
     {
      "city": "Seoul",
@@ -300,7 +300,7 @@
    "ios_pct": 3.3,
    "premium_pct": 27.7,
    "budget_pct": 14.1,
-   "sellable_pct": 98.0,
+   "usable_pct": 98.0,
    "top_cities": [
     {
      "city": "Haiphong",
@@ -351,7 +351,7 @@
    "ios_pct": 4.1,
    "premium_pct": 27.8,
    "budget_pct": 14.7,
-   "sellable_pct": 98.2,
+   "usable_pct": 98.2,
    "top_cities": [
     {
      "city": "Bang Na",
@@ -402,7 +402,7 @@
    "ios_pct": 3.4,
    "premium_pct": 27.5,
    "budget_pct": 14.5,
-   "sellable_pct": 98.3,
+   "usable_pct": 98.3,
    "top_cities": [
     {
      "city": "Makati City",
@@ -453,7 +453,7 @@
    "ios_pct": 3.3,
    "premium_pct": 26.7,
    "budget_pct": 14.0,
-   "sellable_pct": 97.8,
+   "usable_pct": 97.8,
    "top_cities": [
     {
      "city": "Taipei",
@@ -504,7 +504,7 @@
    "ios_pct": 3.9,
    "premium_pct": 26.5,
    "budget_pct": 12.8,
-   "sellable_pct": 97.7,
+   "usable_pct": 97.7,
    "top_cities": [
     {
      "city": "Kuala Lumpur",
@@ -555,7 +555,7 @@
    "ios_pct": 3.7,
    "premium_pct": 27.6,
    "budget_pct": 12.7,
-   "sellable_pct": 98.0,
+   "usable_pct": 98.0,
    "top_cities": [
     {
      "city": "Singapore",
@@ -598,7 +598,7 @@
    "ios_pct": 3.7,
    "premium_pct": 20.6,
    "budget_pct": 13.9,
-   "sellable_pct": 98.1,
+   "usable_pct": 98.1,
    "top_cities": [
     {
      "city": "Kowloon",
@@ -648,1741 +648,1741 @@
    "la": -11,
    "lo": 123,
    "rows": 129,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": -9,
    "lo": 111,
    "rows": 174,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": -9,
    "lo": 112,
    "rows": 356,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": -9,
    "lo": 113,
    "rows": 295,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": -9,
    "lo": 114,
    "rows": 221,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": -9,
    "lo": 115,
    "rows": 618,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": -9,
    "lo": 116,
    "rows": 169,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": -9,
    "lo": 118,
    "rows": 44,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": -8,
    "lo": 107,
    "rows": 175,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": -8,
    "lo": 108,
    "rows": 270,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": -8,
    "lo": 109,
    "rows": 423,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": -8,
    "lo": 110,
    "rows": 2519,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": -8,
    "lo": 111,
    "rows": 406,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": -8,
    "lo": 112,
    "rows": 3228,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": -8,
    "lo": 113,
    "rows": 134,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": -8,
    "lo": 114,
    "rows": 33,
-   "sellable": 0.94
+   "usable": 0.94
   },
   {
    "la": -7,
    "lo": 105,
    "rows": 32,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": -7,
    "lo": 106,
    "rows": 7857,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": -7,
    "lo": 107,
    "rows": 2839,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": -7,
    "lo": 108,
    "rows": 485,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": -7,
    "lo": 109,
    "rows": 172,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": -7,
    "lo": 110,
    "rows": 314,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": -7,
    "lo": 111,
    "rows": 130,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": -7,
    "lo": 112,
    "rows": 46,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": -6,
    "lo": 104,
    "rows": 29,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": -6,
    "lo": 105,
    "rows": 387,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": -6,
    "lo": 119,
    "rows": 883,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": -6,
    "lo": 122,
    "rows": 23,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": -5,
    "lo": 104,
    "rows": 35,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": -5,
    "lo": 105,
    "rows": 26,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": -5,
    "lo": 119,
    "rows": 35,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": -5,
    "lo": 120,
    "rows": 35,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": -5,
    "lo": 121,
    "rows": 21,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": -5,
    "lo": 122,
    "rows": 31,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": -5,
    "lo": 136,
    "rows": 60,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": -4,
    "lo": 102,
    "rows": 74,
-   "sellable": 0.96
+   "usable": 0.96
   },
   {
    "la": -4,
    "lo": 103,
    "rows": 30,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": -4,
    "lo": 104,
    "rows": 40,
-   "sellable": 0.95
+   "usable": 0.95
   },
   {
    "la": -4,
    "lo": 114,
    "rows": 382,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": -4,
    "lo": 115,
    "rows": 38,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": -4,
    "lo": 119,
    "rows": 73,
-   "sellable": 0.96
+   "usable": 0.96
   },
   {
    "la": -4,
    "lo": 122,
    "rows": 40,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": -4,
    "lo": 128,
    "rows": 98,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": -3,
    "lo": 104,
    "rows": 446,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": -3,
    "lo": 106,
    "rows": 39,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": -3,
    "lo": 111,
    "rows": 34,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": -3,
    "lo": 112,
    "rows": 24,
-   "sellable": 0.96
+   "usable": 0.96
   },
   {
    "la": -3,
    "lo": 113,
    "rows": 126,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": -3,
    "lo": 115,
    "rows": 65,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": -3,
    "lo": 120,
    "rows": 32,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": -3,
    "lo": 140,
    "rows": 113,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": -2,
    "lo": 103,
    "rows": 238,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": -2,
    "lo": 109,
    "rows": 23,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": -2,
    "lo": 116,
    "rows": 293,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": -1,
    "lo": 100,
    "rows": 267,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": -1,
    "lo": 109,
    "rows": 262,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": -1,
    "lo": 113,
    "rows": 38,
-   "sellable": 0.89
+   "usable": 0.89
   },
   {
    "la": -1,
    "lo": 116,
    "rows": 23,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": -1,
    "lo": 117,
    "rows": 279,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": -1,
    "lo": 119,
    "rows": 105,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": -1,
    "lo": 131,
    "rows": 67,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": -1,
    "lo": 134,
    "rows": 20,
-   "sellable": 0.95
+   "usable": 0.95
   },
   {
    "la": 0,
    "lo": 101,
    "rows": 626,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 0,
    "lo": 104,
    "rows": 69,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 0,
    "lo": 108,
    "rows": 29,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 0,
    "lo": 109,
    "rows": 25,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 0,
    "lo": 117,
    "rows": 55,
-   "sellable": 0.95
+   "usable": 0.95
   },
   {
    "la": 0,
    "lo": 122,
    "rows": 21,
-   "sellable": 0.95
+   "usable": 0.95
   },
   {
    "la": 0,
    "lo": 123,
    "rows": 91,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 0,
    "lo": 127,
    "rows": 52,
-   "sellable": 0.94
+   "usable": 0.94
   },
   {
    "la": 1,
    "lo": 101,
    "rows": 62,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 1,
    "lo": 102,
    "rows": 37,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 1,
    "lo": 103,
    "rows": 1804,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 1,
    "lo": 104,
    "rows": 249,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 1,
    "lo": 109,
    "rows": 22,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 1,
    "lo": 110,
    "rows": 92,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 1,
    "lo": 124,
    "rows": 284,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 1,
    "lo": 125,
    "rows": 29,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 2,
    "lo": 99,
    "rows": 245,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 2,
    "lo": 101,
    "rows": 440,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 2,
    "lo": 102,
    "rows": 175,
-   "sellable": 0.95
+   "usable": 0.95
   },
   {
    "la": 2,
    "lo": 103,
    "rows": 31,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 2,
    "lo": 111,
    "rows": 38,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 2,
    "lo": 117,
    "rows": 35,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 3,
    "lo": 98,
    "rows": 1082,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 3,
    "lo": 99,
    "rows": 37,
-   "sellable": 0.95
+   "usable": 0.95
   },
   {
    "la": 3,
    "lo": 101,
    "rows": 1459,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 3,
    "lo": 102,
    "rows": 40,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 3,
    "lo": 103,
    "rows": 90,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 3,
    "lo": 113,
    "rows": 23,
-   "sellable": 0.96
+   "usable": 0.96
   },
   {
    "la": 3,
    "lo": 117,
    "rows": 48,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 4,
    "lo": 96,
    "rows": 21,
-   "sellable": 0.95
+   "usable": 0.95
   },
   {
    "la": 4,
    "lo": 100,
    "rows": 52,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 4,
    "lo": 101,
    "rows": 120,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 4,
    "lo": 103,
    "rows": 22,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 4,
    "lo": 117,
    "rows": 23,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 5,
    "lo": 95,
    "rows": 134,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 5,
    "lo": 97,
    "rows": 27,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 5,
    "lo": 100,
    "rows": 304,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 5,
    "lo": 102,
    "rows": 25,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 5,
    "lo": 103,
    "rows": 29,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 5,
    "lo": 116,
    "rows": 68,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 5,
    "lo": 118,
    "rows": 28,
-   "sellable": 0.93
+   "usable": 0.93
   },
   {
    "la": 6,
    "lo": 100,
    "rows": 125,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 6,
    "lo": 101,
    "rows": 73,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 6,
    "lo": 102,
    "rows": 45,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 6,
    "lo": 116,
    "rows": 32,
-   "sellable": 0.91
+   "usable": 0.91
   },
   {
    "la": 6,
    "lo": 124,
    "rows": 27,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 6,
    "lo": 125,
    "rows": 51,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 7,
    "lo": 98,
    "rows": 109,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 7,
    "lo": 99,
    "rows": 56,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 7,
    "lo": 100,
    "rows": 89,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 7,
    "lo": 124,
    "rows": 23,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 7,
    "lo": 125,
    "rows": 125,
-   "sellable": 0.96
+   "usable": 0.96
   },
   {
    "la": 8,
    "lo": 98,
    "rows": 68,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 8,
    "lo": 99,
    "rows": 101,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 8,
    "lo": 123,
    "rows": 25,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 8,
    "lo": 124,
    "rows": 66,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 8,
    "lo": 125,
    "rows": 41,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 9,
    "lo": 98,
    "rows": 22,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 9,
    "lo": 99,
    "rows": 81,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 9,
    "lo": 105,
    "rows": 161,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 9,
    "lo": 106,
    "rows": 32,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 9,
    "lo": 123,
    "rows": 27,
-   "sellable": 0.96
+   "usable": 0.96
   },
   {
    "la": 10,
    "lo": 99,
    "rows": 35,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 10,
    "lo": 105,
    "rows": 312,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 10,
    "lo": 106,
    "rows": 1762,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 10,
    "lo": 107,
    "rows": 131,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 10,
    "lo": 108,
    "rows": 29,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 10,
    "lo": 122,
    "rows": 109,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 10,
    "lo": 123,
    "rows": 174,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 11,
    "lo": 99,
    "rows": 27,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 11,
    "lo": 106,
    "rows": 245,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 11,
    "lo": 107,
    "rows": 88,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 11,
    "lo": 108,
    "rows": 133,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 12,
    "lo": 99,
    "rows": 75,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 12,
    "lo": 100,
    "rows": 144,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 12,
    "lo": 101,
    "rows": 137,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 12,
    "lo": 102,
    "rows": 56,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 12,
    "lo": 107,
    "rows": 29,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 12,
    "lo": 108,
    "rows": 98,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 12,
    "lo": 109,
    "rows": 82,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 12,
    "lo": 123,
    "rows": 22,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 13,
    "lo": 99,
    "rows": 160,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 13,
    "lo": 100,
    "rows": 2868,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 13,
    "lo": 101,
    "rows": 207,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 13,
    "lo": 102,
    "rows": 29,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 13,
    "lo": 108,
    "rows": 40,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 13,
    "lo": 109,
    "rows": 56,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 13,
    "lo": 121,
    "rows": 82,
-   "sellable": 0.95
+   "usable": 0.95
   },
   {
    "la": 13,
    "lo": 123,
    "rows": 65,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 14,
    "lo": 99,
    "rows": 65,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 14,
    "lo": 100,
    "rows": 489,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 14,
    "lo": 101,
    "rows": 108,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 14,
    "lo": 102,
    "rows": 106,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 14,
    "lo": 103,
    "rows": 58,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 14,
    "lo": 104,
    "rows": 20,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 14,
    "lo": 108,
    "rows": 34,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 14,
    "lo": 120,
    "rows": 1217,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 14,
    "lo": 121,
    "rows": 2252,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 15,
    "lo": 99,
    "rows": 36,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 15,
    "lo": 100,
    "rows": 103,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 15,
    "lo": 101,
    "rows": 53,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 15,
    "lo": 102,
    "rows": 80,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 15,
    "lo": 103,
    "rows": 66,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 15,
    "lo": 104,
    "rows": 105,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 15,
    "lo": 105,
    "rows": 21,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 15,
    "lo": 108,
    "rows": 117,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 15,
    "lo": 120,
    "rows": 244,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 15,
    "lo": 121,
    "rows": 24,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 16,
    "lo": 98,
    "rows": 30,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 16,
    "lo": 99,
    "rows": 77,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 16,
    "lo": 100,
    "rows": 106,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 16,
    "lo": 101,
    "rows": 34,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 16,
    "lo": 102,
    "rows": 124,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 16,
    "lo": 103,
    "rows": 80,
-   "sellable": 0.94
+   "usable": 0.94
   },
   {
    "la": 16,
    "lo": 104,
    "rows": 35,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 16,
    "lo": 107,
    "rows": 84,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 16,
    "lo": 108,
    "rows": 55,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 16,
    "lo": 120,
    "rows": 116,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 16,
    "lo": 121,
    "rows": 47,
-   "sellable": 0.96
+   "usable": 0.96
   },
   {
    "la": 17,
    "lo": 99,
    "rows": 28,
-   "sellable": 0.96
+   "usable": 0.96
   },
   {
    "la": 17,
    "lo": 100,
    "rows": 33,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 17,
    "lo": 101,
    "rows": 31,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 17,
    "lo": 102,
    "rows": 128,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 17,
    "lo": 103,
    "rows": 43,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 17,
    "lo": 104,
    "rows": 59,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 17,
    "lo": 106,
    "rows": 37,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 17,
    "lo": 120,
    "rows": 21,
-   "sellable": 0.9
+   "usable": 0.9
   },
   {
    "la": 17,
    "lo": 121,
    "rows": 57,
-   "sellable": 0.96
+   "usable": 0.96
   },
   {
    "la": 18,
    "lo": 98,
    "rows": 94,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 18,
    "lo": 99,
    "rows": 175,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 18,
    "lo": 100,
    "rows": 42,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 18,
    "lo": 105,
    "rows": 140,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 19,
    "lo": 99,
    "rows": 106,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 19,
    "lo": 105,
    "rows": 199,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 20,
    "lo": 99,
    "rows": 25,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 20,
    "lo": 105,
    "rows": 655,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 20,
    "lo": 106,
    "rows": 784,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 20,
    "lo": 107,
    "rows": 35,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 21,
    "lo": 103,
    "rows": 29,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 21,
    "lo": 104,
    "rows": 46,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 21,
    "lo": 105,
    "rows": 1274,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 21,
    "lo": 106,
    "rows": 353,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 21,
    "lo": 107,
    "rows": 25,
-   "sellable": 0.96
+   "usable": 0.96
   },
   {
    "la": 22,
    "lo": 103,
    "rows": 30,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 22,
    "lo": 104,
    "rows": 32,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 22,
    "lo": 105,
    "rows": 24,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 22,
    "lo": 106,
    "rows": 25,
-   "sellable": 0.96
+   "usable": 0.96
   },
   {
    "la": 22,
    "lo": 113,
    "rows": 26,
-   "sellable": 0.96
+   "usable": 0.96
   },
   {
    "la": 22,
    "lo": 114,
    "rows": 244,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 22,
    "lo": 120,
    "rows": 856,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 22,
    "lo": 121,
    "rows": 27,
-   "sellable": 0.96
+   "usable": 0.96
   },
   {
    "la": 23,
    "lo": 120,
    "rows": 705,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 23,
    "lo": 121,
    "rows": 53,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 24,
    "lo": 120,
    "rows": 979,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 24,
    "lo": 121,
    "rows": 881,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 25,
    "lo": 121,
    "rows": 1525,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 26,
    "lo": 127,
    "rows": 289,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 31,
    "lo": 130,
    "rows": 248,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 31,
    "lo": 131,
    "rows": 150,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 32,
    "lo": 129,
    "rows": 136,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 32,
    "lo": 130,
    "rows": 372,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 32,
    "lo": 131,
    "rows": 72,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 33,
    "lo": 126,
    "rows": 155,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 33,
    "lo": 129,
    "rows": 88,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 33,
    "lo": 130,
    "rows": 1363,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 33,
    "lo": 131,
    "rows": 242,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 33,
    "lo": 132,
    "rows": 208,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 33,
    "lo": 133,
    "rows": 177,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 33,
    "lo": 135,
    "rows": 29,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 34,
    "lo": 126,
    "rows": 83,
-   "sellable": 0.94
+   "usable": 0.94
   },
   {
    "la": 34,
    "lo": 127,
    "rows": 110,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 34,
    "lo": 128,
    "rows": 103,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 34,
    "lo": 131,
    "rows": 137,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 34,
    "lo": 132,
    "rows": 535,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 34,
    "lo": 133,
    "rows": 705,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 34,
    "lo": 134,
    "rows": 701,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 34,
    "lo": 135,
    "rows": 4582,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 34,
    "lo": 136,
    "rows": 502,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 34,
    "lo": 137,
    "rows": 692,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 34,
    "lo": 138,
    "rows": 238,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 34,
    "lo": 139,
    "rows": 22,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 35,
    "lo": 126,
    "rows": 395,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 35,
    "lo": 127,
    "rows": 231,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 35,
    "lo": 128,
    "rows": 1086,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 35,
    "lo": 129,
    "rows": 829,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 35,
    "lo": 132,
    "rows": 47,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 35,
    "lo": 133,
    "rows": 110,
-   "sellable": 0.96
+   "usable": 0.96
   },
   {
    "la": 35,
    "lo": 134,
    "rows": 99,
-   "sellable": 0.96
+   "usable": 0.96
   },
   {
    "la": 35,
    "lo": 135,
    "rows": 401,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 35,
    "lo": 136,
    "rows": 1703,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 35,
    "lo": 137,
    "rows": 529,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 35,
    "lo": 138,
    "rows": 541,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 35,
    "lo": 139,
    "rows": 8877,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 35,
    "lo": 140,
    "rows": 1056,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 36,
    "lo": 126,
    "rows": 191,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 36,
    "lo": 127,
    "rows": 982,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 36,
    "lo": 128,
    "rows": 246,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 36,
    "lo": 129,
    "rows": 118,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 36,
    "lo": 136,
    "rows": 351,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 36,
    "lo": 137,
    "rows": 295,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 36,
    "lo": 138,
    "rows": 282,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 36,
    "lo": 139,
    "rows": 1059,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 36,
    "lo": 140,
    "rows": 433,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 37,
    "lo": 126,
    "rows": 2565,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 37,
    "lo": 127,
    "rows": 2459,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 37,
    "lo": 128,
    "rows": 138,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 37,
    "lo": 129,
    "rows": 52,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 37,
    "lo": 138,
    "rows": 179,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 37,
    "lo": 139,
    "rows": 200,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 37,
    "lo": 140,
    "rows": 291,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 38,
    "lo": 127,
    "rows": 32,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 38,
    "lo": 128,
    "rows": 59,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 38,
    "lo": 139,
    "rows": 56,
-   "sellable": 0.96
+   "usable": 0.96
   },
   {
    "la": 38,
    "lo": 140,
    "rows": 526,
-   "sellable": 0.97
+   "usable": 0.97
   },
   {
    "la": 38,
    "lo": 141,
    "rows": 99,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 39,
    "lo": 140,
    "rows": 111,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 39,
    "lo": 141,
    "rows": 138,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 40,
    "lo": 140,
    "rows": 123,
-   "sellable": 0.96
+   "usable": 0.96
   },
   {
    "la": 40,
    "lo": 141,
    "rows": 74,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 41,
    "lo": 140,
    "rows": 60,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 42,
    "lo": 140,
    "rows": 26,
-   "sellable": 1.0
+   "usable": 1.0
   },
   {
    "la": 42,
    "lo": 141,
    "rows": 140,
-   "sellable": 0.98
+   "usable": 0.98
   },
   {
    "la": 42,
    "lo": 143,
    "rows": 57,
-   "sellable": 0.96
+   "usable": 0.96
   },
   {
    "la": 42,
    "lo": 144,
    "rows": 22,
-   "sellable": 0.91
+   "usable": 0.91
   },
   {
    "la": 43,
    "lo": 141,
    "rows": 553,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 43,
    "lo": 142,
    "rows": 81,
-   "sellable": 0.99
+   "usable": 0.99
   },
   {
    "la": 43,
    "lo": 143,
    "rows": 27,
-   "sellable": 0.96
+   "usable": 0.96
   },
   {
    "la": 43,
    "lo": 144,
    "rows": 40,
-   "sellable": 0.97
+   "usable": 0.97
   }
  ],
  "hours": {
@@ -2504,7 +2504,7 @@
    "vertical": "Automotive \u00b7 Finance",
    "rule": "Android phone, premium model tier, within 60 km of Jakarta",
    "raw": 2243,
-   "deliverable": 2243,
+   "usable": 2243,
    "strict": 124,
    "dropped_pct": 0.0,
    "strict_dropped_pct": 94.5
@@ -2514,7 +2514,7 @@
    "vertical": "Travel \u00b7 CPG",
    "rule": "Phone seen 18:00-23:59 local time, within 50 km of central Tokyo",
    "raw": 2520,
-   "deliverable": 2520,
+   "usable": 2520,
    "strict": 604,
    "dropped_pct": 0.0,
    "strict_dropped_pct": 76.0
@@ -2524,7 +2524,7 @@
    "vertical": "Finance \u00b7 Travel \u00b7 Automotive",
    "rule": "iOS phone, any country in the feed",
    "raw": 2638,
-   "deliverable": 2633,
+   "usable": 2633,
    "strict": 1441,
    "dropped_pct": 0.2,
    "strict_dropped_pct": 45.4
@@ -2534,7 +2534,7 @@
    "vertical": "Telecom upgrades \u00b7 Financial inclusion",
    "rule": "Android 9 or older in ID, PH, VN, TH, MY",
    "raw": 5738,
-   "deliverable": 5733,
+   "usable": 5733,
    "strict": 2028,
    "dropped_pct": 0.1,
    "strict_dropped_pct": 64.7
@@ -2544,7 +2544,7 @@
    "vertical": "Automotive \u00b7 Finance",
    "rule": "Android phone, premium tier, within 60 km of Seoul",
    "raw": 1360,
-   "deliverable": 1360,
+   "usable": 1360,
    "strict": 70,
    "dropped_pct": 0.0,
    "strict_dropped_pct": 94.9
@@ -2554,7 +2554,7 @@
    "vertical": "Food delivery \u00b7 Gaming \u00b7 CPG",
    "rule": "Phone active between 23:00 and 04:59 local time",
    "raw": 10425,
-   "deliverable": 10417,
+   "usable": 10417,
    "strict": 2438,
    "dropped_pct": 0.1,
    "strict_dropped_pct": 76.6

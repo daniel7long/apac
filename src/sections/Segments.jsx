@@ -1,16 +1,17 @@
 import data from "../data/results.json";
 import { Section, Callout } from "../components/Section.jsx";
-import { num, pct } from "../format.js";
+import { num } from "../format.js";
 
 export default function Segments() {
-  const { segments } = data;
+  const { segments, flags, devices } = data;
+  const unroutable = flags.find((f) => f.key === "ip_unroutable");
   const top = Math.max(...segments.map((s) => s.raw));
   return (
     <Section
       id="segments"
-      kicker="Task 1 · Example audience segments"
-      title="What the enriched data turns into"
-      lede="Each segment is a rule over the derived features, tied to an industry vertical AlikeAudience already sells into. Two bars per segment: what the row-level gate lets through, and what would survive if a buyer also audited IPs and device models."
+      kicker="Task 1 · Example segments"
+      title="Six segments built from the derived features"
+      lede="Each is a rule over the features. Blue bars count rows after the row-level checks, orange bars after a stricter check on IPs and device models."
       tone="alt"
     >
       <div className="segments">
@@ -23,37 +24,34 @@ export default function Segments() {
             <p className="rule">{s.rule}</p>
             <div className="dual">
               <div>
-                <span className="dual-label">Deliverable now</span>
+                <span className="dual-label">After row-level checks</span>
                 <span className="dual-track">
-                  <span style={{ width: `${(100 * s.deliverable) / top}%`, background: "var(--accent)" }} />
+                  <span style={{ width: `${(100 * s.usable) / top}%`, background: "var(--accent)" }} />
                 </span>
-                <b>{num(s.deliverable)}</b>
+                <b>{num(s.usable)}</b>
               </div>
               <div>
-                <span className="dual-label">If IPs and models are audited</span>
+                <span className="dual-label">After strict IP and device checks</span>
                 <span className="dual-track">
-                  <span style={{ width: `${(100 * s.strict) / top}%`, background: "var(--warn)" }} />
+                  <span style={{ width: `${(100 * s.strict) / top}%`, background: "var(--orange)" }} />
                 </span>
                 <b>{num(s.strict)}</b>
               </div>
             </div>
-            <p className="muted small">A strict buyer would lose {s.strict_dropped_pct}% of this segment.</p>
+            <p className="result">
+              <b>Result:</b> {s.strict_dropped_pct}% of the segment fails the strict check.
+            </p>
           </article>
         ))}
       </div>
 
-      <Callout kind="warn" title="Read the amber bars carefully">
-        The two premium Android segments lose about 95% of their audience under the strict view. {data.devices.premium_us_variant_pct}%
-        of premium-tier rows are US-carrier model variants (for example <code>SM-S908U</code>) seen in Asia, and{" "}
-        {data.flags.find((f) => f.key === "ip_unroutable").pct}% of all IPs are not routable. A premium segment built on these rows is exactly the
-        kind a buyer would challenge, so I would raise it with the data provider before selling it. Counts are rows, and with one
-        row per user, rows equal users.
+      <Callout kind="warn" title="Conclusion">
+        The two premium Android segments lose about 95% of their rows under the strict check. {devices.premium_us_variant_pct}% of
+        premium-tier rows are US-carrier models (for example <code>SM-S908U</code>) seen in Asia, and {unroutable.pct}% of all IPs are
+        not routable. These segments are not reliable until the data source is validated.
       </Callout>
-      <p className="muted">
-        Sizes here are after the k-anonymity gate, so every location these segments could be broken down by holds at least 50
-        users. Segment membership overlaps: a user can sit in several segments. Share of the whole file ranges from{" "}
-        {pct(Math.min(...segments.map((s) => s.deliverable)), data.meta.rows)} to{" "}
-        {pct(Math.max(...segments.map((s) => s.deliverable)), data.meta.rows)}.
+      <p className="muted small">
+        Counts are rows, and with one row per user, rows equal users. Segments overlap. All counts are after the k = 50 location rule.
       </p>
     </Section>
   );

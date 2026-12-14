@@ -4,13 +4,13 @@ import { BarList, HourLines, Legend, Columns } from "../components/Charts.jsx";
 import { num, pct } from "../format.js";
 
 const dictionary = [
-  ["country, city", "Reverse geocode of the coordinate", "Geo targeting at market and metro level", "All verticals"],
-  ["location precision", "Decimal places plus how often the same point repeats", "Tells a buyer if a point is a GPS fix or a city centre", "Quality, pricing"],
-  ["os, os_version", "User agent", "Recency of device, upgrade cycles", "Telecom, finance"],
-  ["brand, model", "User agent model string", "Handset mix per market", "CPG, automotive"],
-  ["price tier", "Model-name rules (premium, mid, budget)", "Stand-in for affluence", "Automotive, finance, travel"],
-  ["in-app vs browser", "WebView and Safari tokens", "Where the signal was captured", "Ad-tech activation"],
-  ["local hour, weekday", "UTC timestamp converted with the coordinate's time zone", "Daypart targeting", "Food delivery, travel, gaming"],
+  ["country, city", "Reverse geocode of the coordinate", "Market and metro-level geography"],
+  ["location precision", "Decimal places and how often the point repeats", "Separates GPS-grade points from city centroids"],
+  ["os, os version", "User agent", "Device recency"],
+  ["brand, model", "User-agent model string", "Handset mix"],
+  ["price tier", "Model-name rules (premium, mid, budget)", "Proxy for device cost"],
+  ["in-app vs browser", "WebView and Safari tokens", "Capture context"],
+  ["local hour, weekday", "UTC time plus the coordinate's time zone", "Daily activity pattern"],
 ];
 
 export default function Features() {
@@ -18,12 +18,11 @@ export default function Features() {
   const tierRows = ["premium", "mid", "budget", "apple", "non_phone", "unknown"]
     .filter((k) => devices.tier[k])
     .map((k) => ({ label: k.replace("_", "-"), value: devices.tier[k] }));
-  const androidRows = Object.entries(devices.android_major).map(([k, v]) => ({
-    label: `Android ${k}`,
-    value: v,
-    color: Number(k) <= 9 ? "var(--warn)" : "var(--accent)",
-  }));
   const iosRows = Object.entries(devices.ios_major).map(([k, v]) => ({ label: `iOS ${k}`, value: v }));
+  const old = Object.entries(devices.android_major)
+    .filter(([k]) => Number(k) <= 9)
+    .reduce((a, [, v]) => a + v, 0);
+  const hh = (i) => String(i).padStart(2, "0");
   const peakUtc = hours.utc.indexOf(Math.max(...hours.utc));
   const peakLocal = hours.local.indexOf(Math.max(...hours.local));
   const lowLocal = hours.local.indexOf(Math.min(...hours.local));
@@ -31,18 +30,17 @@ export default function Features() {
   return (
     <Section
       id="features"
-      kicker="Task 1 · Features they'd sell"
-      title="Seven raw fields become audience attributes"
-      lede="AlikeAudience sells segments, so each derived column is something a media buyer can target on. Nothing here needs a second data source: it is all derived from the five columns in the file."
+      kicker="Task 1 · Derived features"
+      title="Seven features come from the five raw columns"
+      lede="No external data is used."
     >
       <div className="table-wrap">
         <table className="table">
           <thead>
             <tr>
               <th>Feature</th>
-              <th>How it is derived</th>
-              <th>Why a buyer cares</th>
-              <th>Verticals</th>
+              <th>Derived from</th>
+              <th>Analytic use</th>
             </tr>
           </thead>
           <tbody>
@@ -59,57 +57,57 @@ export default function Features() {
 
       <div className="grid two">
         <div className="card">
-          <h3>Time: converting to local time makes the pattern visible</h3>
+          <h3>Local time reveals the daily pattern</h3>
           <HourLines
             label="Rows by hour of day, UTC versus local time"
             series={[
-              { name: "UTC (as stored)", values: hours.utc, color: "var(--muted-line)", dashed: true },
+              { name: "UTC (as stored)", values: hours.utc, color: "var(--line-strong)", dashed: true },
               { name: "Local time", values: hours.local, color: "var(--accent)" },
             ]}
           />
-          <Legend items={[{ name: "UTC (as stored)", color: "var(--muted-line)" }, { name: "Local time", color: "var(--accent)" }]} />
-          <p className="muted">
-            In UTC the file peaks at {String(peakUtc).padStart(2, "0")}:00, which means nothing across {meta.time_zones} time zones. In local
-            time it is one smooth curve peaking at {String(peakLocal).padStart(2, "0")}:00 and bottoming out at{" "}
-            {String(lowLocal).padStart(2, "0")}:00. That smoothness is also a quiet check that the time-zone step is right.
+          <Legend items={[{ name: "UTC (as stored)", color: "var(--line-strong)" }, { name: "Local time", color: "var(--accent)" }]} />
+          <p className="result">
+            <b>Result:</b> UTC peaks at {hh(peakUtc)}:00 but spans {meta.time_zones} time zones. In local time one smooth curve peaks
+            at {hh(peakLocal)}:00 and bottoms out at {hh(lowLocal)}:00, which also supports the time-zone step.
           </p>
         </div>
         <div className="card">
-          <h3>Device: price tier</h3>
+          <h3>Device price tier</h3>
           <BarList rows={tierRows} label="Rows by device price tier" />
-          <p className="muted">
-            Tiers come from transparent model-name rules, for example Galaxy S and Note flagships and Pixel 6 or 7 are
-            premium, Galaxy A0x and A1x, Nokia and Redmi are budget. {devices.in_app_pct}% of traffic is
-            captured inside apps (WebView), which is typical of SDK-sourced signals.
+          <p className="result">
+            <b>Result:</b> mid-range phones dominate. Tiers come from model-name rules, and {devices.in_app_pct}% of rows are captured in
+            in-app WebViews.
           </p>
         </div>
       </div>
 
       <div className="grid two">
         <div className="card">
-          <h3>Android versions: amber marks Android 9 and older</h3>
+          <h3>Android version (orange: 9 or older)</h3>
           <Columns
             label="Rows by Android major version"
-            bins={Object.entries(devices.android_major).map(([k, v]) => ({ label: k, value: v, color: Number(k) <= 9 ? "var(--warn)" : "var(--accent)" }))}
+            bins={Object.entries(devices.android_major).map(([k, v]) => ({
+              label: k,
+              value: v,
+              color: Number(k) <= 9 ? "var(--orange)" : "var(--accent)",
+            }))}
           />
-          <p className="muted">
-            {num(Object.entries(devices.android_major).filter(([k]) => Number(k) <= 9).reduce((a, [, v]) => a + v, 0))} rows run
-            Android 9 or older, a ready-made segment for upgrade offers and financial-inclusion campaigns.
+          <p className="result">
+            <b>Result:</b> {num(old)} rows run Android 9 or older.
           </p>
         </div>
         <div className="card">
-          <h3>iPhone is a small slice</h3>
+          <h3>iOS version</h3>
           <BarList rows={iosRows} label="Rows by iOS major version" />
-          <p className="muted">
-            {num(devices.os.iOS)} iOS rows against {num(devices.os.Android)} Android: the feed is {pct(devices.os.Android, meta.rows, 0)}{" "}
-            Android, so any premium audience is mostly premium Android, not iPhone.
+          <p className="result">
+            <b>Result:</b> {num(devices.os.iOS)} iOS rows against {num(devices.os.Android)} Android: the feed is{" "}
+            {pct(devices.os.Android, meta.rows, 0)} Android.
           </p>
         </div>
       </div>
 
-      <Callout title="Honest limit">
-        The price tier is a heuristic, not a measurement. With a device database such as DeviceAtlas or 51Degrees it would
-        become a lookup against real launch prices (see Task 2).
+      <Callout title="Limit">
+        Price tier is a heuristic. A device database such as DeviceAtlas would replace it with a lookup of real launch prices.
       </Callout>
     </Section>
   );

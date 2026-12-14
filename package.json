@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "AlikeAudience Data Engineer skill test: pipeline, features, segments, quality flags, privacy and market coverage (Task 1) with rationale and next steps (Task 2).",
+  "description": "AlikeAudience data analysis: pipeline, features, segments, quality flags, privacy and market coverage (Task 1) with rationale and next steps (Task 2).",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

@@ -44,11 +44,11 @@ function CoverageMap({ grid }) {
           key={`${g.la}/${g.lo}`}
           cx={px(g.lo + 0.5)}
           cy={py(g.la + 0.5)}
-          r={2 + 11 * Math.sqrt(g.rows / max)}
-          fill="var(--accent)"
-          fillOpacity="0.55"
-          stroke="var(--accent)"
-          strokeWidth="0.6"
+          r={2.2 + 11 * Math.sqrt(g.rows / max)}
+          fill="var(--orange)"
+          fillOpacity="0.85"
+          stroke="var(--orange-dark)"
+          strokeWidth="0.9"
         >
           <title>{`${num(g.rows)} rows in the 1° cell at ${g.la}°, ${g.lo}°`}</title>
         </circle>
@@ -67,18 +67,21 @@ export default function Market() {
   const top = market[0].rows;
   const jpid = market.filter((m) => m.code === "JP" || m.code === "ID").reduce((a, m) => a + m.share, 0);
   const hk = market.find((m) => m.code === "HK");
+  const premium = market.map((m) => m.premium_pct);
+  const ios = market.map((m) => m.ios_pct);
+  const range = (a) => `${Math.min(...a).toFixed(0)} to ${Math.max(...a).toFixed(0)}%`;
 
   return (
     <Section
       id="market"
       kicker="Task 1 · Market coverage"
-      title="Where the scale is, and where it is not"
-      lede="Coverage by country, from the offline reverse geocode. Each circle on the map is a one-degree cell, sized by row count. Select a country to see its local-time pattern."
+      title={`Japan and Indonesia hold ${jpid.toFixed(0)}% of the rows`}
+      lede="Each circle is a one-degree cell, sized by row count. Select a country for its local-hour profile."
     >
       <div className="grid map-grid">
         <div className="card map-card">
           <CoverageMap grid={grid} />
-          <p className="muted small">No base map on purpose: the dots are the data. Lines mark every 10° of longitude and latitude.</p>
+          <p className="muted small">No base map: the dots are the data. Grid lines every 10°.</p>
         </div>
         <div className="card">
           <h3>Countries by volume</h3>
@@ -91,7 +94,7 @@ export default function Market() {
                   <th>Share</th>
                   <th>Premium</th>
                   <th>iOS</th>
-                  <th>Sellable</th>
+                  <th>Usable</th>
                 </tr>
               </thead>
               <tbody>
@@ -109,15 +112,15 @@ export default function Market() {
                     <td>{m.share}%</td>
                     <td>{m.premium_pct}%</td>
                     <td>{m.ios_pct}%</td>
-                    <td>{m.sellable_pct}%</td>
+                    <td>{m.usable_pct}%</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
           <p className="muted small">
-            A further {num(market_other_rows)} rows sit in countries with under 100 rows each (the lookup assigns a few points to
-            China, Cambodia, Laos and North Korea), so they are left out of the table.
+            {num(market_other_rows)} further rows fall in countries with under 100 rows each (China, Cambodia, Laos, North Korea) and are
+            left out.
           </p>
         </div>
       </div>
@@ -130,34 +133,32 @@ export default function Market() {
             series={[{ name: cur.name, values: cur.hours, color: "var(--accent)" }]}
             height={170}
           />
-          <p className="muted">
-            Peak at {hourLabel(cur.peak_local_hour)} local time. Top places:{" "}
+          <p className="result">
+            <b>Result:</b> peak at {hourLabel(cur.peak_local_hour)} local time. Top places:{" "}
             {cur.top_cities.map((c) => `${c.city} (${num(c.rows)})`).join(", ")}.
           </p>
         </div>
         <div className="card">
-          <h3>What the coverage means for a sales team</h3>
+          <h3>Coverage findings</h3>
           <ul className="plain">
             <li>
-              <b>Two markets carry the file.</b> Japan and Indonesia hold {jpid.toFixed(0)}% of the rows. Southeast Asian audiences
-              outside Indonesia are thin, though still large enough for national segments.
+              <b>Two markets dominate.</b> {market[2].name} follows with {market[2].share}%; every other country has {market[3].share}% or less.
             </li>
             <li>
-              <b>Hong Kong is almost absent.</b> {hk ? `${num(hk.rows)} rows` : "A handful of rows"}, even though AlikeAudience has a
-              Hong Kong office, so this sample cannot demonstrate a Hong Kong audience.
+              <b>Hong Kong is almost absent</b> ({hk ? num(hk.rows) : "few"} rows), so this sample cannot describe it.
             </li>
             <li>
-              <b>Device mix is nearly identical in every market</b>: premium and iOS shares barely move between countries. Real markets
-              differ (iPhone share in Japan is far above Indonesia's), which is one more sign the file is synthetic.
+              <b>Device mix is similar everywhere:</b> premium share {range(premium)}, iOS {range(ios)}. Real markets differ
+              more, another sign the file is synthetic.
             </li>
           </ul>
         </div>
       </div>
 
-      <Callout title="Method note">
-        Country is the country of the nearest populated place, found offline with <code>reverse_geocoder</code>. It needs no API key
-        and runs in seconds, but it can mislabel points near borders or at sea. {data.flags.find((f) => f.key === "far_from_place").rows} rows are more than 100 km from any
-        populated place and are flagged.
+      <Callout title="Method">
+        Country is that of the nearest populated place (offline <code>reverse_geocoder</code>), so border and sea points can be
+        mislabelled. {data.flags.find((f) => f.key === "far_from_place").rows} rows lie over 100 km from any populated place and are
+        flagged.
       </Callout>
     </Section>
   );
