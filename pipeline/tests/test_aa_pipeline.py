@@ -121,7 +121,7 @@ def test_quality_score_and_tiers():
     assert aa.quality_score({}) == 100
     assert aa.quality_score({"missing_user_agent": True}) == 60
     assert aa.quality_score({k: True for k in aa.FLAG_WEIGHTS}) == 100 - sum(aa.ROW_FLAG_WEIGHTS.values())
-    assert aa.tier_of(100) == "high" and aa.tier_of(70) == "sellable" and aa.tier_of(69) == "low"
+    assert aa.tier_of(100) == "high" and aa.tier_of(70) == "usable" and aa.tier_of(69) == "low"
 
 
 def test_feed_level_flags_do_not_change_a_rows_score():

@@ -117,7 +117,7 @@ def enrich(df: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
                    for r in df[flag_cols].itertuples(index=False, name=None)]
     df["any_row_flag"] = df[[f"f_{k}" for k in aa.ROW_FLAG_WEIGHTS]].any(axis=1)
     df["quality_tier"] = df["score"].map(aa.tier_of)
-    df["sellable"] = df["score"] >= aa.SELLABLE_MIN
+    df["usable"] = df["score"] >= aa.USABLE_MIN
 
     # 8. privacy layer
     df["geohash5"] = [aa.geohash(a, b, 5) for a, b in zip(df["lat"], df["lon"])]
@@ -158,10 +158,10 @@ def segments(df: pd.DataFrame) -> list[dict]:
     out = []
     for name, vertical, rule, mask in defs:
         m = mask.fillna(False)
-        ok = m & df["sellable"] & df["geo_cell"].ne("suppressed")
+        ok = m & df["usable"] & df["geo_cell"].ne("suppressed")
         strict = ok & ~df["f_ip_unroutable"] & ~df["f_us_device_apac_geo"]
         out.append({"name": name, "vertical": vertical, "rule": rule,
-                    "raw": int(m.sum()), "deliverable": int(ok.sum()), "strict": int(strict.sum()),
+                    "raw": int(m.sum()), "usable": int(ok.sum()), "strict": int(strict.sum()),
                     "dropped_pct": round(100 * (1 - ok.sum() / max(m.sum(), 1)), 1),
                     "strict_dropped_pct": round(100 * (1 - strict.sum() / max(m.sum(), 1)), 1)})
     return out
@@ -199,7 +199,7 @@ def aggregates(df: pd.DataFrame, stats: dict) -> dict:
             "ios_pct": round(100 * (g["os"] == "iOS").mean(), 1),
             "premium_pct": round(100 * (g["tier"] == "premium").mean(), 1),
             "budget_pct": round(100 * (g["tier"] == "budget").mean(), 1),
-            "sellable_pct": round(100 * g["sellable"].mean(), 1),
+            "usable_pct": round(100 * g["usable"].mean(), 1),
             "top_cities": [{"city": c, "rows": int(v)} for c, v in g["city"].value_counts().head(3).items()],
             "peak_local_hour": int(hours.idxmax()),
             "hours": hours.astype(int).tolist(),
@@ -207,7 +207,7 @@ def aggregates(df: pd.DataFrame, stats: dict) -> dict:
     market.sort(key=lambda r: -r["rows"])
 
     grid = (df.assign(la=np.floor(df["lat"]).astype(int), lo=np.floor(df["lon"]).astype(int))
-              .groupby(["la", "lo"]).agg(rows=("lat", "size"), sellable=("sellable", "mean")).reset_index())
+              .groupby(["la", "lo"]).agg(rows=("lat", "size"), usable=("usable", "mean")).reset_index())
     grid = grid[grid["rows"] >= 20]
 
     utc_hours = df["ts"].dt.hour.value_counts().reindex(range(24), fill_value=0).astype(int).tolist()
@@ -244,14 +244,14 @@ def aggregates(df: pd.DataFrame, stats: dict) -> dict:
         {"step": "Raw rows", "rows": stats["rows_in"]},
         {"step": "Valid coordinates and timestamps", "rows": n},
         {"step": "Has a user agent", "rows": int((~df["missing_ua"]).sum())},
-        {"step": "Quality score at least 70 (sellable)", "rows": int(df["sellable"].sum())},
-        {"step": "Geo cell holds at least 50 users (k-anonymous)", "rows": int((df["sellable"] & (df["geo_cell"] != "suppressed")).sum())},
+        {"step": "Quality score at least 70 (usable)", "rows": int(df["usable"].sum())},
+        {"step": "Geo cell holds at least 50 users (k-anonymous)", "rows": int((df["usable"] & (df["geo_cell"] != "suppressed")).sum())},
     ]
 
     return {
         "meta": {
             "rows": n, "unique_users": int(df["user_id"].nunique()), "window": [df["ts"].min().strftime("%Y-%m-%d"), df["ts"].max().strftime("%Y-%m-%d")],
-            "countries": len(market), "time_zones": int(df["tz"].nunique()), "k": K, "sellable_min": aa.SELLABLE_MIN,
+            "countries": len(market), "time_zones": int(df["tz"].nunique()), "k": K, "usable_min": aa.USABLE_MIN,
             "ts_collision_rows": int(df["ts_collision"].sum()),
             "max_rows_same_second": int(df.groupby("timestamp").size().max()),
             "coordinate_decimals": {str(k): int(v) for k, v in df["coord_decimals"].value_counts().sort_index().items()},
@@ -261,11 +261,11 @@ def aggregates(df: pd.DataFrame, stats: dict) -> dict:
         "funnel": funnel,
         "flags": flags, "rows_with_any_flag": any_flag,
         "rows_fully_clean": int((~df[[f"f_{k}" for k in aa.FLAG_WEIGHTS]].any(axis=1)).sum()),
-        "rows_strict_ok": int((df["sellable"] & ~df["f_ip_unroutable"] & ~df["f_us_device_apac_geo"]).sum()),
+        "rows_strict_ok": int((df["usable"] & ~df["f_ip_unroutable"] & ~df["f_us_device_apac_geo"]).sum()),
         "tiers": {k: int(v) for k, v in tier_counts.items()},
         "score_hist": {"bins": ["0-19", "20-39", "40-59", "60-69", "70-79", "80-89", "90-100"], "rows": score_hist},
         "market": market, "market_other_rows": int(n - sum(m["rows"] for m in market)),
-        "grid": [{"la": int(r.la), "lo": int(r.lo), "rows": int(r.rows), "sellable": round(float(r.sellable), 2)} for r in grid.itertuples()],
+        "grid": [{"la": int(r.la), "lo": int(r.lo), "rows": int(r.rows), "usable": round(float(r.usable), 2)} for r in grid.itertuples()],
         "hours": {"utc": utc_hours, "local": local_hours},
         "devices": {"os": os_mix, "tier": tier_mix, "brand": brand_mix, "kind": kind_mix,
                     "in_app_pct": round(100 * float(df["in_app"].astype(bool).mean()), 1),
@@ -304,7 +304,7 @@ def main() -> None:
 
     # user-level output: hashed id, truncated IP, k-anonymous cell only. No raw IP, no raw coordinates.
     keep = ["user_hash", "local_ts", "date", "country", "city", "geo_cell", "ip_network", "os", "os_major",
-            "brand", "model", "kind", "tier", "in_app", "local_hour", "score", "quality_tier", "sellable"]
+            "brand", "model", "kind", "tier", "in_app", "local_hour", "score", "quality_tier", "usable"]
     clean = df[keep].copy()
     clean["os_major"] = clean["os_major"].astype("Int64")
     clean["in_app"] = clean["in_app"].astype(bool)

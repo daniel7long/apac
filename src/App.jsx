@@ -11,7 +11,7 @@ const nav = [
   ["pipeline", "Pipeline"],
   ["features", "Features"],
   ["segments", "Segments"],
-  ["quality", "Quality flags"],
+  ["quality", "Quality"],
   ["privacy", "Privacy"],
   ["market", "Market"],
   ["task2", "Task 2"],
@@ -23,7 +23,7 @@ export default function App() {
       <nav className="topnav" aria-label="Sections">
         <div className="wrap">
           <a href="#top" className="brand">
-            <i /> AlikeAudience data test
+            <i /> AlikeAudience Data Analysis
           </a>
           <ul>
             {nav.map(([id, label]) => (
@@ -47,8 +47,8 @@ export default function App() {
       <footer className="footer">
         <div className="wrap">
           <p>
-            Daniel Long · AlikeAudience Data Engineer skill test · all figures computed from the supplied file by the pipeline in this
-            repository. The raw data is not published here.
+            Daniel Long · AlikeAudience Data Analysis · every figure is computed from the supplied file by the pipeline in this
+            repository. The raw data is not published.
           </p>
         </div>
       </footer>

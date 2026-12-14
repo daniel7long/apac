@@ -1,6 +1,6 @@
-# AlikeAudience data test
+# AlikeAudience data analysis
 
-Daniel Long's submission for the AlikeAudience Data Engineer skill test.
+Daniel Long's analysis of the AlikeAudience mobile location dataset.
 
 - **Task 1:** a tested Python pipeline (`pipeline/`) that cleans, enriches, quality-scores and anonymises the 100,000-row file, plus a React site that presents the pipeline, features, example segments, fraud and quality flags, privacy layer and market coverage.
 - **Task 2:** the same site explains why each choice was made and what could be done with more data or tools.
