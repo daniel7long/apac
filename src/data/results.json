@@ -1,0 +1,2646 @@
+{
+ "meta": {
+  "rows": 100000,
+  "unique_users": 100000,
+  "window": [
+   "2022-12-01",
+   "2022-12-31"
+  ],
+  "countries": 10,
+  "time_zones": 16,
+  "k": 50,
+  "sellable_min": 70,
+  "ts_collision_rows": 6325,
+  "max_rows_same_second": 5,
+  "coordinate_decimals": {
+   "0": 9,
+   "1": 90,
+   "2": 14951,
+   "3": 14,
+   "4": 2650,
+   "5": 27596,
+   "6": 44075,
+   "7": 7820,
+   "8": 2791,
+   "9": 4
+  },
+  "distinct_coordinates": 81354,
+  "top_repeated_coordinate": {
+   "value": "106.81 -6.26",
+   "rows": 1320
+  }
+ },
+ "funnel": [
+  {
+   "step": "Raw rows",
+   "rows": 100000
+  },
+  {
+   "step": "Valid coordinates and timestamps",
+   "rows": 100000
+  },
+  {
+   "step": "Has a user agent",
+   "rows": 98091
+  },
+  {
+   "step": "Quality score at least 70 (sellable)",
+   "rows": 98061
+  },
+  {
+   "step": "Geo cell holds at least 50 users (k-anonymous)",
+   "rows": 97994
+  }
+ ],
+ "flags": [
+  {
+   "key": "missing_user_agent",
+   "label": "Missing user agent",
+   "weight": 40,
+   "rows": 1909,
+   "pct": 1.91,
+   "scope": "row"
+  },
+  {
+   "key": "ip_private",
+   "label": "Private-range IP address",
+   "weight": 15,
+   "rows": 3867,
+   "pct": 3.87,
+   "scope": "row"
+  },
+  {
+   "key": "far_from_place",
+   "label": "Coordinate over 100 km from any populated place",
+   "weight": 20,
+   "rows": 146,
+   "pct": 0.15,
+   "scope": "row"
+  },
+  {
+   "key": "centroid_coordinate",
+   "label": "Low-precision, heavily repeated coordinate (city centroid)",
+   "weight": 10,
+   "rows": 11571,
+   "pct": 11.57,
+   "scope": "row"
+  },
+  {
+   "key": "non_phone_device",
+   "label": "Non-phone device (TV box, tablet, desktop)",
+   "weight": 10,
+   "rows": 6596,
+   "pct": 6.6,
+   "scope": "row"
+  },
+  {
+   "key": "ip_unroutable",
+   "label": "IP address is not publicly routable (multicast / reserved)",
+   "weight": 0,
+   "rows": 46789,
+   "pct": 46.79,
+   "scope": "feed"
+  },
+  {
+   "key": "us_device_apac_geo",
+   "label": "US-carrier device model seen in Asia-Pacific",
+   "weight": 0,
+   "rows": 51935,
+   "pct": 51.94,
+   "scope": "feed"
+  }
+ ],
+ "rows_with_any_flag": 22293,
+ "rows_fully_clean": 17771,
+ "rows_strict_ok": 24480,
+ "tiers": {
+  "high": 96515,
+  "low": 1939,
+  "sellable": 1546
+ },
+ "score_hist": {
+  "bins": [
+   "0-19",
+   "20-39",
+   "40-59",
+   "60-69",
+   "70-79",
+   "80-89",
+   "90-100"
+  ],
+  "rows": [
+   1,
+   9,
+   265,
+   1664,
+   698,
+   3956,
+   93407
+  ]
+ },
+ "market": [
+  {
+   "code": "JP",
+   "name": "Japan",
+   "rows": 30259,
+   "share": 30.3,
+   "ios_pct": 3.7,
+   "premium_pct": 26.9,
+   "budget_pct": 14.4,
+   "sellable_pct": 98.1,
+   "top_cities": [
+    {
+     "city": "Tokyo",
+     "rows": 1349
+    },
+    {
+     "city": "Kawasaki",
+     "rows": 573
+    },
+    {
+     "city": "Yokohama",
+     "rows": 557
+    }
+   ],
+   "peak_local_hour": 17,
+   "hours": [
+    752,
+    657,
+    630,
+    570,
+    579,
+    601,
+    844,
+    1044,
+    1136,
+    946,
+    1435,
+    1525,
+    1642,
+    1730,
+    1742,
+    1815,
+    2015,
+    2078,
+    1948,
+    1709,
+    1499,
+    1302,
+    1147,
+    913
+   ]
+  },
+  {
+   "code": "ID",
+   "name": "Indonesia",
+   "rows": 29794,
+   "share": 29.8,
+   "ios_pct": 3.7,
+   "premium_pct": 27.0,
+   "budget_pct": 14.3,
+   "sellable_pct": 98.0,
+   "top_cities": [
+    {
+     "city": "Jakarta",
+     "rows": 4354
+    },
+    {
+     "city": "Bandung",
+     "rows": 1421
+    },
+    {
+     "city": "Semarang",
+     "rows": 1374
+    }
+   ],
+   "peak_local_hour": 17,
+   "hours": [
+    653,
+    543,
+    363,
+    407,
+    379,
+    777,
+    978,
+    933,
+    1114,
+    1421,
+    1479,
+    1603,
+    1746,
+    1740,
+    1755,
+    1828,
+    1796,
+    1895,
+    1848,
+    1748,
+    1505,
+    1298,
+    1136,
+    849
+   ]
+  },
+  {
+   "code": "KR",
+   "name": "South Korea",
+   "rows": 9840,
+   "share": 9.8,
+   "ios_pct": 3.7,
+   "premium_pct": 27.9,
+   "budget_pct": 13.9,
+   "sellable_pct": 98.0,
+   "top_cities": [
+    {
+     "city": "Seoul",
+     "rows": 709
+    },
+    {
+     "city": "Incheon",
+     "rows": 455
+    },
+    {
+     "city": "Busan",
+     "rows": 419
+    }
+   ],
+   "peak_local_hour": 17,
+   "hours": [
+    158,
+    118,
+    95,
+    77,
+    88,
+    111,
+    176,
+    332,
+    503,
+    308,
+    440,
+    619,
+    656,
+    676,
+    687,
+    701,
+    750,
+    765,
+    718,
+    576,
+    450,
+    373,
+    248,
+    215
+   ]
+  },
+  {
+   "code": "VN",
+   "name": "Vietnam",
+   "rows": 7288,
+   "share": 7.3,
+   "ios_pct": 3.3,
+   "premium_pct": 27.7,
+   "budget_pct": 14.1,
+   "sellable_pct": 98.0,
+   "top_cities": [
+    {
+     "city": "Haiphong",
+     "rows": 156
+    },
+    {
+     "city": "Ho Chi Minh City",
+     "rows": 139
+    },
+    {
+     "city": "Quan Binh Thanh",
+     "rows": 128
+    }
+   ],
+   "peak_local_hour": 16,
+   "hours": [
+    152,
+    138,
+    117,
+    120,
+    108,
+    115,
+    192,
+    203,
+    310,
+    432,
+    409,
+    374,
+    351,
+    408,
+    422,
+    482,
+    518,
+    454,
+    442,
+    371,
+    355,
+    331,
+    269,
+    215
+   ]
+  },
+  {
+   "code": "TH",
+   "name": "Thailand",
+   "rows": 7089,
+   "share": 7.1,
+   "ios_pct": 4.1,
+   "premium_pct": 27.8,
+   "budget_pct": 14.7,
+   "sellable_pct": 98.2,
+   "top_cities": [
+    {
+     "city": "Bang Na",
+     "rows": 116
+    },
+    {
+     "city": "Phatthaya",
+     "rows": 104
+    },
+    {
+     "city": "Bang Bua Thong",
+     "rows": 95
+    }
+   ],
+   "peak_local_hour": 15,
+   "hours": [
+    150,
+    119,
+    93,
+    87,
+    82,
+    102,
+    195,
+    224,
+    313,
+    377,
+    334,
+    398,
+    445,
+    430,
+    429,
+    489,
+    466,
+    438,
+    437,
+    401,
+    346,
+    296,
+    249,
+    189
+   ]
+  },
+  {
+   "code": "PH",
+   "name": "Philippines",
+   "rows": 5057,
+   "share": 5.1,
+   "ios_pct": 3.4,
+   "premium_pct": 27.5,
+   "budget_pct": 14.5,
+   "sellable_pct": 98.3,
+   "top_cities": [
+    {
+     "city": "Makati City",
+     "rows": 241
+    },
+    {
+     "city": "Sambayanihan People's Village",
+     "rows": 192
+    },
+    {
+     "city": "Bagong Pagasa",
+     "rows": 152
+    }
+   ],
+   "peak_local_hour": 18,
+   "hours": [
+    85,
+    80,
+    61,
+    52,
+    63,
+    102,
+    114,
+    173,
+    147,
+    223,
+    273,
+    291,
+    265,
+    307,
+    352,
+    358,
+    331,
+    305,
+    370,
+    309,
+    261,
+    228,
+    174,
+    133
+   ]
+  },
+  {
+   "code": "TW",
+   "name": "Taiwan",
+   "rows": 5057,
+   "share": 5.1,
+   "ios_pct": 3.3,
+   "premium_pct": 26.7,
+   "budget_pct": 14.0,
+   "sellable_pct": 97.8,
+   "top_cities": [
+    {
+     "city": "Taipei",
+     "rows": 915
+    },
+    {
+     "city": "Banqiao",
+     "rows": 573
+    },
+    {
+     "city": "Taichung",
+     "rows": 398
+    }
+   ],
+   "peak_local_hour": 17,
+   "hours": [
+    85,
+    76,
+    64,
+    40,
+    32,
+    47,
+    109,
+    233,
+    108,
+    201,
+    255,
+    285,
+    294,
+    297,
+    305,
+    360,
+    350,
+    424,
+    412,
+    309,
+    249,
+    219,
+    178,
+    125
+   ]
+  },
+  {
+   "code": "MY",
+   "name": "Malaysia",
+   "rows": 4128,
+   "share": 4.1,
+   "ios_pct": 3.9,
+   "premium_pct": 26.5,
+   "budget_pct": 12.8,
+   "sellable_pct": 97.7,
+   "top_cities": [
+    {
+     "city": "Kuala Lumpur",
+     "rows": 507
+    },
+    {
+     "city": "Johor Bahru",
+     "rows": 334
+    },
+    {
+     "city": "Kampung Pasir Gudang Baru",
+     "rows": 260
+    }
+   ],
+   "peak_local_hour": 17,
+   "hours": [
+    178,
+    112,
+    70,
+    67,
+    46,
+    50,
+    68,
+    117,
+    99,
+    134,
+    167,
+    191,
+    205,
+    202,
+    247,
+    255,
+    250,
+    259,
+    248,
+    238,
+    251,
+    233,
+    240,
+    201
+   ]
+  },
+  {
+   "code": "SG",
+   "name": "Singapore",
+   "rows": 1201,
+   "share": 1.2,
+   "ios_pct": 3.7,
+   "premium_pct": 27.6,
+   "budget_pct": 12.7,
+   "sellable_pct": 98.0,
+   "top_cities": [
+    {
+     "city": "Singapore",
+     "rows": 1201
+    }
+   ],
+   "peak_local_hour": 19,
+   "hours": [
+    36,
+    33,
+    23,
+    17,
+    8,
+    18,
+    24,
+    34,
+    26,
+    48,
+    45,
+    58,
+    58,
+    59,
+    80,
+    75,
+    76,
+    71,
+    75,
+    89,
+    64,
+    67,
+    59,
+    58
+   ]
+  },
+  {
+   "code": "HK",
+   "name": "Hong Kong",
+   "rows": 267,
+   "share": 0.3,
+   "ios_pct": 3.7,
+   "premium_pct": 20.6,
+   "budget_pct": 13.9,
+   "sellable_pct": 98.1,
+   "top_cities": [
+    {
+     "city": "Kowloon",
+     "rows": 64
+    },
+    {
+     "city": "Sham Shui Po",
+     "rows": 38
+    },
+    {
+     "city": "Tsuen Wan",
+     "rows": 32
+    }
+   ],
+   "peak_local_hour": 15,
+   "hours": [
+    6,
+    6,
+    6,
+    4,
+    1,
+    1,
+    5,
+    9,
+    5,
+    16,
+    12,
+    17,
+    17,
+    17,
+    12,
+    23,
+    17,
+    15,
+    18,
+    16,
+    16,
+    9,
+    11,
+    8
+   ]
+  }
+ ],
+ "market_other_rows": 20,
+ "grid": [
+  {
+   "la": -11,
+   "lo": 123,
+   "rows": 129,
+   "sellable": 0.98
+  },
+  {
+   "la": -9,
+   "lo": 111,
+   "rows": 174,
+   "sellable": 0.97
+  },
+  {
+   "la": -9,
+   "lo": 112,
+   "rows": 356,
+   "sellable": 0.98
+  },
+  {
+   "la": -9,
+   "lo": 113,
+   "rows": 295,
+   "sellable": 0.99
+  },
+  {
+   "la": -9,
+   "lo": 114,
+   "rows": 221,
+   "sellable": 0.97
+  },
+  {
+   "la": -9,
+   "lo": 115,
+   "rows": 618,
+   "sellable": 0.98
+  },
+  {
+   "la": -9,
+   "lo": 116,
+   "rows": 169,
+   "sellable": 0.98
+  },
+  {
+   "la": -9,
+   "lo": 118,
+   "rows": 44,
+   "sellable": 1.0
+  },
+  {
+   "la": -8,
+   "lo": 107,
+   "rows": 175,
+   "sellable": 0.98
+  },
+  {
+   "la": -8,
+   "lo": 108,
+   "rows": 270,
+   "sellable": 0.99
+  },
+  {
+   "la": -8,
+   "lo": 109,
+   "rows": 423,
+   "sellable": 0.98
+  },
+  {
+   "la": -8,
+   "lo": 110,
+   "rows": 2519,
+   "sellable": 0.98
+  },
+  {
+   "la": -8,
+   "lo": 111,
+   "rows": 406,
+   "sellable": 0.99
+  },
+  {
+   "la": -8,
+   "lo": 112,
+   "rows": 3228,
+   "sellable": 0.98
+  },
+  {
+   "la": -8,
+   "lo": 113,
+   "rows": 134,
+   "sellable": 0.99
+  },
+  {
+   "la": -8,
+   "lo": 114,
+   "rows": 33,
+   "sellable": 0.94
+  },
+  {
+   "la": -7,
+   "lo": 105,
+   "rows": 32,
+   "sellable": 0.97
+  },
+  {
+   "la": -7,
+   "lo": 106,
+   "rows": 7857,
+   "sellable": 0.98
+  },
+  {
+   "la": -7,
+   "lo": 107,
+   "rows": 2839,
+   "sellable": 0.98
+  },
+  {
+   "la": -7,
+   "lo": 108,
+   "rows": 485,
+   "sellable": 0.98
+  },
+  {
+   "la": -7,
+   "lo": 109,
+   "rows": 172,
+   "sellable": 0.97
+  },
+  {
+   "la": -7,
+   "lo": 110,
+   "rows": 314,
+   "sellable": 0.98
+  },
+  {
+   "la": -7,
+   "lo": 111,
+   "rows": 130,
+   "sellable": 0.98
+  },
+  {
+   "la": -7,
+   "lo": 112,
+   "rows": 46,
+   "sellable": 1.0
+  },
+  {
+   "la": -6,
+   "lo": 104,
+   "rows": 29,
+   "sellable": 1.0
+  },
+  {
+   "la": -6,
+   "lo": 105,
+   "rows": 387,
+   "sellable": 0.99
+  },
+  {
+   "la": -6,
+   "lo": 119,
+   "rows": 883,
+   "sellable": 0.98
+  },
+  {
+   "la": -6,
+   "lo": 122,
+   "rows": 23,
+   "sellable": 1.0
+  },
+  {
+   "la": -5,
+   "lo": 104,
+   "rows": 35,
+   "sellable": 1.0
+  },
+  {
+   "la": -5,
+   "lo": 105,
+   "rows": 26,
+   "sellable": 1.0
+  },
+  {
+   "la": -5,
+   "lo": 119,
+   "rows": 35,
+   "sellable": 1.0
+  },
+  {
+   "la": -5,
+   "lo": 120,
+   "rows": 35,
+   "sellable": 0.97
+  },
+  {
+   "la": -5,
+   "lo": 121,
+   "rows": 21,
+   "sellable": 1.0
+  },
+  {
+   "la": -5,
+   "lo": 122,
+   "rows": 31,
+   "sellable": 1.0
+  },
+  {
+   "la": -5,
+   "lo": 136,
+   "rows": 60,
+   "sellable": 0.97
+  },
+  {
+   "la": -4,
+   "lo": 102,
+   "rows": 74,
+   "sellable": 0.96
+  },
+  {
+   "la": -4,
+   "lo": 103,
+   "rows": 30,
+   "sellable": 1.0
+  },
+  {
+   "la": -4,
+   "lo": 104,
+   "rows": 40,
+   "sellable": 0.95
+  },
+  {
+   "la": -4,
+   "lo": 114,
+   "rows": 382,
+   "sellable": 0.97
+  },
+  {
+   "la": -4,
+   "lo": 115,
+   "rows": 38,
+   "sellable": 0.97
+  },
+  {
+   "la": -4,
+   "lo": 119,
+   "rows": 73,
+   "sellable": 0.96
+  },
+  {
+   "la": -4,
+   "lo": 122,
+   "rows": 40,
+   "sellable": 1.0
+  },
+  {
+   "la": -4,
+   "lo": 128,
+   "rows": 98,
+   "sellable": 0.98
+  },
+  {
+   "la": -3,
+   "lo": 104,
+   "rows": 446,
+   "sellable": 0.97
+  },
+  {
+   "la": -3,
+   "lo": 106,
+   "rows": 39,
+   "sellable": 0.97
+  },
+  {
+   "la": -3,
+   "lo": 111,
+   "rows": 34,
+   "sellable": 1.0
+  },
+  {
+   "la": -3,
+   "lo": 112,
+   "rows": 24,
+   "sellable": 0.96
+  },
+  {
+   "la": -3,
+   "lo": 113,
+   "rows": 126,
+   "sellable": 0.98
+  },
+  {
+   "la": -3,
+   "lo": 115,
+   "rows": 65,
+   "sellable": 0.98
+  },
+  {
+   "la": -3,
+   "lo": 120,
+   "rows": 32,
+   "sellable": 1.0
+  },
+  {
+   "la": -3,
+   "lo": 140,
+   "rows": 113,
+   "sellable": 0.97
+  },
+  {
+   "la": -2,
+   "lo": 103,
+   "rows": 238,
+   "sellable": 0.97
+  },
+  {
+   "la": -2,
+   "lo": 109,
+   "rows": 23,
+   "sellable": 1.0
+  },
+  {
+   "la": -2,
+   "lo": 116,
+   "rows": 293,
+   "sellable": 0.98
+  },
+  {
+   "la": -1,
+   "lo": 100,
+   "rows": 267,
+   "sellable": 0.98
+  },
+  {
+   "la": -1,
+   "lo": 109,
+   "rows": 262,
+   "sellable": 1.0
+  },
+  {
+   "la": -1,
+   "lo": 113,
+   "rows": 38,
+   "sellable": 0.89
+  },
+  {
+   "la": -1,
+   "lo": 116,
+   "rows": 23,
+   "sellable": 1.0
+  },
+  {
+   "la": -1,
+   "lo": 117,
+   "rows": 279,
+   "sellable": 0.99
+  },
+  {
+   "la": -1,
+   "lo": 119,
+   "rows": 105,
+   "sellable": 0.98
+  },
+  {
+   "la": -1,
+   "lo": 131,
+   "rows": 67,
+   "sellable": 0.97
+  },
+  {
+   "la": -1,
+   "lo": 134,
+   "rows": 20,
+   "sellable": 0.95
+  },
+  {
+   "la": 0,
+   "lo": 101,
+   "rows": 626,
+   "sellable": 0.97
+  },
+  {
+   "la": 0,
+   "lo": 104,
+   "rows": 69,
+   "sellable": 0.97
+  },
+  {
+   "la": 0,
+   "lo": 108,
+   "rows": 29,
+   "sellable": 1.0
+  },
+  {
+   "la": 0,
+   "lo": 109,
+   "rows": 25,
+   "sellable": 1.0
+  },
+  {
+   "la": 0,
+   "lo": 117,
+   "rows": 55,
+   "sellable": 0.95
+  },
+  {
+   "la": 0,
+   "lo": 122,
+   "rows": 21,
+   "sellable": 0.95
+  },
+  {
+   "la": 0,
+   "lo": 123,
+   "rows": 91,
+   "sellable": 0.97
+  },
+  {
+   "la": 0,
+   "lo": 127,
+   "rows": 52,
+   "sellable": 0.94
+  },
+  {
+   "la": 1,
+   "lo": 101,
+   "rows": 62,
+   "sellable": 1.0
+  },
+  {
+   "la": 1,
+   "lo": 102,
+   "rows": 37,
+   "sellable": 1.0
+  },
+  {
+   "la": 1,
+   "lo": 103,
+   "rows": 1804,
+   "sellable": 0.98
+  },
+  {
+   "la": 1,
+   "lo": 104,
+   "rows": 249,
+   "sellable": 0.98
+  },
+  {
+   "la": 1,
+   "lo": 109,
+   "rows": 22,
+   "sellable": 1.0
+  },
+  {
+   "la": 1,
+   "lo": 110,
+   "rows": 92,
+   "sellable": 1.0
+  },
+  {
+   "la": 1,
+   "lo": 124,
+   "rows": 284,
+   "sellable": 0.97
+  },
+  {
+   "la": 1,
+   "lo": 125,
+   "rows": 29,
+   "sellable": 1.0
+  },
+  {
+   "la": 2,
+   "lo": 99,
+   "rows": 245,
+   "sellable": 0.98
+  },
+  {
+   "la": 2,
+   "lo": 101,
+   "rows": 440,
+   "sellable": 0.97
+  },
+  {
+   "la": 2,
+   "lo": 102,
+   "rows": 175,
+   "sellable": 0.95
+  },
+  {
+   "la": 2,
+   "lo": 103,
+   "rows": 31,
+   "sellable": 0.97
+  },
+  {
+   "la": 2,
+   "lo": 111,
+   "rows": 38,
+   "sellable": 1.0
+  },
+  {
+   "la": 2,
+   "lo": 117,
+   "rows": 35,
+   "sellable": 0.97
+  },
+  {
+   "la": 3,
+   "lo": 98,
+   "rows": 1082,
+   "sellable": 0.98
+  },
+  {
+   "la": 3,
+   "lo": 99,
+   "rows": 37,
+   "sellable": 0.95
+  },
+  {
+   "la": 3,
+   "lo": 101,
+   "rows": 1459,
+   "sellable": 0.98
+  },
+  {
+   "la": 3,
+   "lo": 102,
+   "rows": 40,
+   "sellable": 1.0
+  },
+  {
+   "la": 3,
+   "lo": 103,
+   "rows": 90,
+   "sellable": 1.0
+  },
+  {
+   "la": 3,
+   "lo": 113,
+   "rows": 23,
+   "sellable": 0.96
+  },
+  {
+   "la": 3,
+   "lo": 117,
+   "rows": 48,
+   "sellable": 1.0
+  },
+  {
+   "la": 4,
+   "lo": 96,
+   "rows": 21,
+   "sellable": 0.95
+  },
+  {
+   "la": 4,
+   "lo": 100,
+   "rows": 52,
+   "sellable": 1.0
+  },
+  {
+   "la": 4,
+   "lo": 101,
+   "rows": 120,
+   "sellable": 0.97
+  },
+  {
+   "la": 4,
+   "lo": 103,
+   "rows": 22,
+   "sellable": 1.0
+  },
+  {
+   "la": 4,
+   "lo": 117,
+   "rows": 23,
+   "sellable": 1.0
+  },
+  {
+   "la": 5,
+   "lo": 95,
+   "rows": 134,
+   "sellable": 0.97
+  },
+  {
+   "la": 5,
+   "lo": 97,
+   "rows": 27,
+   "sellable": 1.0
+  },
+  {
+   "la": 5,
+   "lo": 100,
+   "rows": 304,
+   "sellable": 0.98
+  },
+  {
+   "la": 5,
+   "lo": 102,
+   "rows": 25,
+   "sellable": 1.0
+  },
+  {
+   "la": 5,
+   "lo": 103,
+   "rows": 29,
+   "sellable": 0.97
+  },
+  {
+   "la": 5,
+   "lo": 116,
+   "rows": 68,
+   "sellable": 0.99
+  },
+  {
+   "la": 5,
+   "lo": 118,
+   "rows": 28,
+   "sellable": 0.93
+  },
+  {
+   "la": 6,
+   "lo": 100,
+   "rows": 125,
+   "sellable": 0.98
+  },
+  {
+   "la": 6,
+   "lo": 101,
+   "rows": 73,
+   "sellable": 1.0
+  },
+  {
+   "la": 6,
+   "lo": 102,
+   "rows": 45,
+   "sellable": 0.98
+  },
+  {
+   "la": 6,
+   "lo": 116,
+   "rows": 32,
+   "sellable": 0.91
+  },
+  {
+   "la": 6,
+   "lo": 124,
+   "rows": 27,
+   "sellable": 1.0
+  },
+  {
+   "la": 6,
+   "lo": 125,
+   "rows": 51,
+   "sellable": 1.0
+  },
+  {
+   "la": 7,
+   "lo": 98,
+   "rows": 109,
+   "sellable": 0.98
+  },
+  {
+   "la": 7,
+   "lo": 99,
+   "rows": 56,
+   "sellable": 1.0
+  },
+  {
+   "la": 7,
+   "lo": 100,
+   "rows": 89,
+   "sellable": 0.99
+  },
+  {
+   "la": 7,
+   "lo": 124,
+   "rows": 23,
+   "sellable": 1.0
+  },
+  {
+   "la": 7,
+   "lo": 125,
+   "rows": 125,
+   "sellable": 0.96
+  },
+  {
+   "la": 8,
+   "lo": 98,
+   "rows": 68,
+   "sellable": 0.99
+  },
+  {
+   "la": 8,
+   "lo": 99,
+   "rows": 101,
+   "sellable": 0.99
+  },
+  {
+   "la": 8,
+   "lo": 123,
+   "rows": 25,
+   "sellable": 1.0
+  },
+  {
+   "la": 8,
+   "lo": 124,
+   "rows": 66,
+   "sellable": 0.97
+  },
+  {
+   "la": 8,
+   "lo": 125,
+   "rows": 41,
+   "sellable": 1.0
+  },
+  {
+   "la": 9,
+   "lo": 98,
+   "rows": 22,
+   "sellable": 1.0
+  },
+  {
+   "la": 9,
+   "lo": 99,
+   "rows": 81,
+   "sellable": 0.98
+  },
+  {
+   "la": 9,
+   "lo": 105,
+   "rows": 161,
+   "sellable": 0.99
+  },
+  {
+   "la": 9,
+   "lo": 106,
+   "rows": 32,
+   "sellable": 0.97
+  },
+  {
+   "la": 9,
+   "lo": 123,
+   "rows": 27,
+   "sellable": 0.96
+  },
+  {
+   "la": 10,
+   "lo": 99,
+   "rows": 35,
+   "sellable": 0.97
+  },
+  {
+   "la": 10,
+   "lo": 105,
+   "rows": 312,
+   "sellable": 0.99
+  },
+  {
+   "la": 10,
+   "lo": 106,
+   "rows": 1762,
+   "sellable": 0.98
+  },
+  {
+   "la": 10,
+   "lo": 107,
+   "rows": 131,
+   "sellable": 0.98
+  },
+  {
+   "la": 10,
+   "lo": 108,
+   "rows": 29,
+   "sellable": 0.97
+  },
+  {
+   "la": 10,
+   "lo": 122,
+   "rows": 109,
+   "sellable": 1.0
+  },
+  {
+   "la": 10,
+   "lo": 123,
+   "rows": 174,
+   "sellable": 0.97
+  },
+  {
+   "la": 11,
+   "lo": 99,
+   "rows": 27,
+   "sellable": 1.0
+  },
+  {
+   "la": 11,
+   "lo": 106,
+   "rows": 245,
+   "sellable": 0.98
+  },
+  {
+   "la": 11,
+   "lo": 107,
+   "rows": 88,
+   "sellable": 1.0
+  },
+  {
+   "la": 11,
+   "lo": 108,
+   "rows": 133,
+   "sellable": 0.99
+  },
+  {
+   "la": 12,
+   "lo": 99,
+   "rows": 75,
+   "sellable": 0.97
+  },
+  {
+   "la": 12,
+   "lo": 100,
+   "rows": 144,
+   "sellable": 0.98
+  },
+  {
+   "la": 12,
+   "lo": 101,
+   "rows": 137,
+   "sellable": 0.97
+  },
+  {
+   "la": 12,
+   "lo": 102,
+   "rows": 56,
+   "sellable": 0.98
+  },
+  {
+   "la": 12,
+   "lo": 107,
+   "rows": 29,
+   "sellable": 1.0
+  },
+  {
+   "la": 12,
+   "lo": 108,
+   "rows": 98,
+   "sellable": 0.97
+  },
+  {
+   "la": 12,
+   "lo": 109,
+   "rows": 82,
+   "sellable": 0.98
+  },
+  {
+   "la": 12,
+   "lo": 123,
+   "rows": 22,
+   "sellable": 1.0
+  },
+  {
+   "la": 13,
+   "lo": 99,
+   "rows": 160,
+   "sellable": 0.98
+  },
+  {
+   "la": 13,
+   "lo": 100,
+   "rows": 2868,
+   "sellable": 0.98
+  },
+  {
+   "la": 13,
+   "lo": 101,
+   "rows": 207,
+   "sellable": 0.98
+  },
+  {
+   "la": 13,
+   "lo": 102,
+   "rows": 29,
+   "sellable": 0.97
+  },
+  {
+   "la": 13,
+   "lo": 108,
+   "rows": 40,
+   "sellable": 0.97
+  },
+  {
+   "la": 13,
+   "lo": 109,
+   "rows": 56,
+   "sellable": 0.98
+  },
+  {
+   "la": 13,
+   "lo": 121,
+   "rows": 82,
+   "sellable": 0.95
+  },
+  {
+   "la": 13,
+   "lo": 123,
+   "rows": 65,
+   "sellable": 1.0
+  },
+  {
+   "la": 14,
+   "lo": 99,
+   "rows": 65,
+   "sellable": 1.0
+  },
+  {
+   "la": 14,
+   "lo": 100,
+   "rows": 489,
+   "sellable": 0.99
+  },
+  {
+   "la": 14,
+   "lo": 101,
+   "rows": 108,
+   "sellable": 0.99
+  },
+  {
+   "la": 14,
+   "lo": 102,
+   "rows": 106,
+   "sellable": 0.98
+  },
+  {
+   "la": 14,
+   "lo": 103,
+   "rows": 58,
+   "sellable": 0.98
+  },
+  {
+   "la": 14,
+   "lo": 104,
+   "rows": 20,
+   "sellable": 1.0
+  },
+  {
+   "la": 14,
+   "lo": 108,
+   "rows": 34,
+   "sellable": 0.97
+  },
+  {
+   "la": 14,
+   "lo": 120,
+   "rows": 1217,
+   "sellable": 0.99
+  },
+  {
+   "la": 14,
+   "lo": 121,
+   "rows": 2252,
+   "sellable": 0.98
+  },
+  {
+   "la": 15,
+   "lo": 99,
+   "rows": 36,
+   "sellable": 0.97
+  },
+  {
+   "la": 15,
+   "lo": 100,
+   "rows": 103,
+   "sellable": 0.97
+  },
+  {
+   "la": 15,
+   "lo": 101,
+   "rows": 53,
+   "sellable": 1.0
+  },
+  {
+   "la": 15,
+   "lo": 102,
+   "rows": 80,
+   "sellable": 0.99
+  },
+  {
+   "la": 15,
+   "lo": 103,
+   "rows": 66,
+   "sellable": 0.98
+  },
+  {
+   "la": 15,
+   "lo": 104,
+   "rows": 105,
+   "sellable": 0.98
+  },
+  {
+   "la": 15,
+   "lo": 105,
+   "rows": 21,
+   "sellable": 1.0
+  },
+  {
+   "la": 15,
+   "lo": 108,
+   "rows": 117,
+   "sellable": 0.97
+  },
+  {
+   "la": 15,
+   "lo": 120,
+   "rows": 244,
+   "sellable": 0.99
+  },
+  {
+   "la": 15,
+   "lo": 121,
+   "rows": 24,
+   "sellable": 1.0
+  },
+  {
+   "la": 16,
+   "lo": 98,
+   "rows": 30,
+   "sellable": 0.97
+  },
+  {
+   "la": 16,
+   "lo": 99,
+   "rows": 77,
+   "sellable": 0.99
+  },
+  {
+   "la": 16,
+   "lo": 100,
+   "rows": 106,
+   "sellable": 0.98
+  },
+  {
+   "la": 16,
+   "lo": 101,
+   "rows": 34,
+   "sellable": 1.0
+  },
+  {
+   "la": 16,
+   "lo": 102,
+   "rows": 124,
+   "sellable": 0.97
+  },
+  {
+   "la": 16,
+   "lo": 103,
+   "rows": 80,
+   "sellable": 0.94
+  },
+  {
+   "la": 16,
+   "lo": 104,
+   "rows": 35,
+   "sellable": 1.0
+  },
+  {
+   "la": 16,
+   "lo": 107,
+   "rows": 84,
+   "sellable": 0.98
+  },
+  {
+   "la": 16,
+   "lo": 108,
+   "rows": 55,
+   "sellable": 1.0
+  },
+  {
+   "la": 16,
+   "lo": 120,
+   "rows": 116,
+   "sellable": 0.98
+  },
+  {
+   "la": 16,
+   "lo": 121,
+   "rows": 47,
+   "sellable": 0.96
+  },
+  {
+   "la": 17,
+   "lo": 99,
+   "rows": 28,
+   "sellable": 0.96
+  },
+  {
+   "la": 17,
+   "lo": 100,
+   "rows": 33,
+   "sellable": 0.97
+  },
+  {
+   "la": 17,
+   "lo": 101,
+   "rows": 31,
+   "sellable": 1.0
+  },
+  {
+   "la": 17,
+   "lo": 102,
+   "rows": 128,
+   "sellable": 0.98
+  },
+  {
+   "la": 17,
+   "lo": 103,
+   "rows": 43,
+   "sellable": 1.0
+  },
+  {
+   "la": 17,
+   "lo": 104,
+   "rows": 59,
+   "sellable": 0.97
+  },
+  {
+   "la": 17,
+   "lo": 106,
+   "rows": 37,
+   "sellable": 0.97
+  },
+  {
+   "la": 17,
+   "lo": 120,
+   "rows": 21,
+   "sellable": 0.9
+  },
+  {
+   "la": 17,
+   "lo": 121,
+   "rows": 57,
+   "sellable": 0.96
+  },
+  {
+   "la": 18,
+   "lo": 98,
+   "rows": 94,
+   "sellable": 0.97
+  },
+  {
+   "la": 18,
+   "lo": 99,
+   "rows": 175,
+   "sellable": 0.99
+  },
+  {
+   "la": 18,
+   "lo": 100,
+   "rows": 42,
+   "sellable": 1.0
+  },
+  {
+   "la": 18,
+   "lo": 105,
+   "rows": 140,
+   "sellable": 1.0
+  },
+  {
+   "la": 19,
+   "lo": 99,
+   "rows": 106,
+   "sellable": 1.0
+  },
+  {
+   "la": 19,
+   "lo": 105,
+   "rows": 199,
+   "sellable": 0.98
+  },
+  {
+   "la": 20,
+   "lo": 99,
+   "rows": 25,
+   "sellable": 1.0
+  },
+  {
+   "la": 20,
+   "lo": 105,
+   "rows": 655,
+   "sellable": 0.98
+  },
+  {
+   "la": 20,
+   "lo": 106,
+   "rows": 784,
+   "sellable": 0.98
+  },
+  {
+   "la": 20,
+   "lo": 107,
+   "rows": 35,
+   "sellable": 0.97
+  },
+  {
+   "la": 21,
+   "lo": 103,
+   "rows": 29,
+   "sellable": 1.0
+  },
+  {
+   "la": 21,
+   "lo": 104,
+   "rows": 46,
+   "sellable": 0.98
+  },
+  {
+   "la": 21,
+   "lo": 105,
+   "rows": 1274,
+   "sellable": 0.98
+  },
+  {
+   "la": 21,
+   "lo": 106,
+   "rows": 353,
+   "sellable": 0.97
+  },
+  {
+   "la": 21,
+   "lo": 107,
+   "rows": 25,
+   "sellable": 0.96
+  },
+  {
+   "la": 22,
+   "lo": 103,
+   "rows": 30,
+   "sellable": 1.0
+  },
+  {
+   "la": 22,
+   "lo": 104,
+   "rows": 32,
+   "sellable": 1.0
+  },
+  {
+   "la": 22,
+   "lo": 105,
+   "rows": 24,
+   "sellable": 1.0
+  },
+  {
+   "la": 22,
+   "lo": 106,
+   "rows": 25,
+   "sellable": 0.96
+  },
+  {
+   "la": 22,
+   "lo": 113,
+   "rows": 26,
+   "sellable": 0.96
+  },
+  {
+   "la": 22,
+   "lo": 114,
+   "rows": 244,
+   "sellable": 0.98
+  },
+  {
+   "la": 22,
+   "lo": 120,
+   "rows": 856,
+   "sellable": 0.98
+  },
+  {
+   "la": 22,
+   "lo": 121,
+   "rows": 27,
+   "sellable": 0.96
+  },
+  {
+   "la": 23,
+   "lo": 120,
+   "rows": 705,
+   "sellable": 0.98
+  },
+  {
+   "la": 23,
+   "lo": 121,
+   "rows": 53,
+   "sellable": 1.0
+  },
+  {
+   "la": 24,
+   "lo": 120,
+   "rows": 979,
+   "sellable": 0.98
+  },
+  {
+   "la": 24,
+   "lo": 121,
+   "rows": 881,
+   "sellable": 0.98
+  },
+  {
+   "la": 25,
+   "lo": 121,
+   "rows": 1525,
+   "sellable": 0.98
+  },
+  {
+   "la": 26,
+   "lo": 127,
+   "rows": 289,
+   "sellable": 0.97
+  },
+  {
+   "la": 31,
+   "lo": 130,
+   "rows": 248,
+   "sellable": 0.99
+  },
+  {
+   "la": 31,
+   "lo": 131,
+   "rows": 150,
+   "sellable": 0.99
+  },
+  {
+   "la": 32,
+   "lo": 129,
+   "rows": 136,
+   "sellable": 0.99
+  },
+  {
+   "la": 32,
+   "lo": 130,
+   "rows": 372,
+   "sellable": 0.98
+  },
+  {
+   "la": 32,
+   "lo": 131,
+   "rows": 72,
+   "sellable": 0.97
+  },
+  {
+   "la": 33,
+   "lo": 126,
+   "rows": 155,
+   "sellable": 0.98
+  },
+  {
+   "la": 33,
+   "lo": 129,
+   "rows": 88,
+   "sellable": 1.0
+  },
+  {
+   "la": 33,
+   "lo": 130,
+   "rows": 1363,
+   "sellable": 0.99
+  },
+  {
+   "la": 33,
+   "lo": 131,
+   "rows": 242,
+   "sellable": 0.99
+  },
+  {
+   "la": 33,
+   "lo": 132,
+   "rows": 208,
+   "sellable": 0.99
+  },
+  {
+   "la": 33,
+   "lo": 133,
+   "rows": 177,
+   "sellable": 0.98
+  },
+  {
+   "la": 33,
+   "lo": 135,
+   "rows": 29,
+   "sellable": 1.0
+  },
+  {
+   "la": 34,
+   "lo": 126,
+   "rows": 83,
+   "sellable": 0.94
+  },
+  {
+   "la": 34,
+   "lo": 127,
+   "rows": 110,
+   "sellable": 0.97
+  },
+  {
+   "la": 34,
+   "lo": 128,
+   "rows": 103,
+   "sellable": 0.98
+  },
+  {
+   "la": 34,
+   "lo": 131,
+   "rows": 137,
+   "sellable": 0.98
+  },
+  {
+   "la": 34,
+   "lo": 132,
+   "rows": 535,
+   "sellable": 0.99
+  },
+  {
+   "la": 34,
+   "lo": 133,
+   "rows": 705,
+   "sellable": 0.97
+  },
+  {
+   "la": 34,
+   "lo": 134,
+   "rows": 701,
+   "sellable": 0.97
+  },
+  {
+   "la": 34,
+   "lo": 135,
+   "rows": 4582,
+   "sellable": 0.98
+  },
+  {
+   "la": 34,
+   "lo": 136,
+   "rows": 502,
+   "sellable": 0.98
+  },
+  {
+   "la": 34,
+   "lo": 137,
+   "rows": 692,
+   "sellable": 0.98
+  },
+  {
+   "la": 34,
+   "lo": 138,
+   "rows": 238,
+   "sellable": 0.97
+  },
+  {
+   "la": 34,
+   "lo": 139,
+   "rows": 22,
+   "sellable": 1.0
+  },
+  {
+   "la": 35,
+   "lo": 126,
+   "rows": 395,
+   "sellable": 0.98
+  },
+  {
+   "la": 35,
+   "lo": 127,
+   "rows": 231,
+   "sellable": 0.97
+  },
+  {
+   "la": 35,
+   "lo": 128,
+   "rows": 1086,
+   "sellable": 0.98
+  },
+  {
+   "la": 35,
+   "lo": 129,
+   "rows": 829,
+   "sellable": 0.98
+  },
+  {
+   "la": 35,
+   "lo": 132,
+   "rows": 47,
+   "sellable": 1.0
+  },
+  {
+   "la": 35,
+   "lo": 133,
+   "rows": 110,
+   "sellable": 0.96
+  },
+  {
+   "la": 35,
+   "lo": 134,
+   "rows": 99,
+   "sellable": 0.96
+  },
+  {
+   "la": 35,
+   "lo": 135,
+   "rows": 401,
+   "sellable": 0.98
+  },
+  {
+   "la": 35,
+   "lo": 136,
+   "rows": 1703,
+   "sellable": 0.98
+  },
+  {
+   "la": 35,
+   "lo": 137,
+   "rows": 529,
+   "sellable": 0.98
+  },
+  {
+   "la": 35,
+   "lo": 138,
+   "rows": 541,
+   "sellable": 0.98
+  },
+  {
+   "la": 35,
+   "lo": 139,
+   "rows": 8877,
+   "sellable": 0.98
+  },
+  {
+   "la": 35,
+   "lo": 140,
+   "rows": 1056,
+   "sellable": 0.98
+  },
+  {
+   "la": 36,
+   "lo": 126,
+   "rows": 191,
+   "sellable": 0.98
+  },
+  {
+   "la": 36,
+   "lo": 127,
+   "rows": 982,
+   "sellable": 0.98
+  },
+  {
+   "la": 36,
+   "lo": 128,
+   "rows": 246,
+   "sellable": 1.0
+  },
+  {
+   "la": 36,
+   "lo": 129,
+   "rows": 118,
+   "sellable": 0.99
+  },
+  {
+   "la": 36,
+   "lo": 136,
+   "rows": 351,
+   "sellable": 0.97
+  },
+  {
+   "la": 36,
+   "lo": 137,
+   "rows": 295,
+   "sellable": 0.98
+  },
+  {
+   "la": 36,
+   "lo": 138,
+   "rows": 282,
+   "sellable": 0.99
+  },
+  {
+   "la": 36,
+   "lo": 139,
+   "rows": 1059,
+   "sellable": 0.97
+  },
+  {
+   "la": 36,
+   "lo": 140,
+   "rows": 433,
+   "sellable": 0.98
+  },
+  {
+   "la": 37,
+   "lo": 126,
+   "rows": 2565,
+   "sellable": 0.98
+  },
+  {
+   "la": 37,
+   "lo": 127,
+   "rows": 2459,
+   "sellable": 0.98
+  },
+  {
+   "la": 37,
+   "lo": 128,
+   "rows": 138,
+   "sellable": 0.99
+  },
+  {
+   "la": 37,
+   "lo": 129,
+   "rows": 52,
+   "sellable": 1.0
+  },
+  {
+   "la": 37,
+   "lo": 138,
+   "rows": 179,
+   "sellable": 0.99
+  },
+  {
+   "la": 37,
+   "lo": 139,
+   "rows": 200,
+   "sellable": 0.97
+  },
+  {
+   "la": 37,
+   "lo": 140,
+   "rows": 291,
+   "sellable": 0.99
+  },
+  {
+   "la": 38,
+   "lo": 127,
+   "rows": 32,
+   "sellable": 0.97
+  },
+  {
+   "la": 38,
+   "lo": 128,
+   "rows": 59,
+   "sellable": 0.97
+  },
+  {
+   "la": 38,
+   "lo": 139,
+   "rows": 56,
+   "sellable": 0.96
+  },
+  {
+   "la": 38,
+   "lo": 140,
+   "rows": 526,
+   "sellable": 0.97
+  },
+  {
+   "la": 38,
+   "lo": 141,
+   "rows": 99,
+   "sellable": 0.98
+  },
+  {
+   "la": 39,
+   "lo": 140,
+   "rows": 111,
+   "sellable": 0.99
+  },
+  {
+   "la": 39,
+   "lo": 141,
+   "rows": 138,
+   "sellable": 0.99
+  },
+  {
+   "la": 40,
+   "lo": 140,
+   "rows": 123,
+   "sellable": 0.96
+  },
+  {
+   "la": 40,
+   "lo": 141,
+   "rows": 74,
+   "sellable": 0.99
+  },
+  {
+   "la": 41,
+   "lo": 140,
+   "rows": 60,
+   "sellable": 1.0
+  },
+  {
+   "la": 42,
+   "lo": 140,
+   "rows": 26,
+   "sellable": 1.0
+  },
+  {
+   "la": 42,
+   "lo": 141,
+   "rows": 140,
+   "sellable": 0.98
+  },
+  {
+   "la": 42,
+   "lo": 143,
+   "rows": 57,
+   "sellable": 0.96
+  },
+  {
+   "la": 42,
+   "lo": 144,
+   "rows": 22,
+   "sellable": 0.91
+  },
+  {
+   "la": 43,
+   "lo": 141,
+   "rows": 553,
+   "sellable": 0.99
+  },
+  {
+   "la": 43,
+   "lo": 142,
+   "rows": 81,
+   "sellable": 0.99
+  },
+  {
+   "la": 43,
+   "lo": 143,
+   "rows": 27,
+   "sellable": 0.96
+  },
+  {
+   "la": 43,
+   "lo": 144,
+   "rows": 40,
+   "sellable": 0.97
+  }
+ ],
+ "hours": {
+  "utc": [
+   2993,
+   4269,
+   5187,
+   5348,
+   5632,
+   5876,
+   6036,
+   6506,
+   6640,
+   6536,
+   6210,
+   5641,
+   5002,
+   4310,
+   3649,
+   3069,
+   2398,
+   1942,
+   1654,
+   1436,
+   1454,
+   1874,
+   2730,
+   3608
+  ],
+  "local": [
+   2255,
+   1882,
+   1522,
+   1441,
+   1386,
+   1924,
+   2707,
+   3302,
+   3762,
+   4108,
+   4849,
+   5361,
+   5681,
+   5868,
+   6031,
+   6386,
+   6571,
+   6707,
+   6519,
+   5766,
+   4998,
+   4356,
+   3711,
+   2907
+  ]
+ },
+ "devices": {
+  "os": {
+   "Android": 94407,
+   "iOS": 3665,
+   "unknown": 1909,
+   "macOS": 15,
+   "other": 4
+  },
+  "tier": {
+   "mid": 47515,
+   "premium": 27130,
+   "budget": 14208,
+   "non_phone": 6596,
+   "apple": 2638,
+   "unknown": 1913
+  },
+  "brand": {
+   "Samsung": 51092,
+   "Motorola": 13578,
+   "Other": 9415,
+   "Google": 4105,
+   "LG": 3831,
+   "Apple": 2638,
+   "OnePlus": 1943,
+   "Xiaomi": 1824
+  },
+  "kind": {
+   "phone": 91491,
+   "tablet": 5985,
+   "unknown": 1913,
+   "tv_box": 596,
+   "desktop": 15
+  },
+  "in_app_pct": 91.5,
+  "premium_us_variant_pct": 90.7,
+  "samsung_us_variant_pct": 76.1,
+  "android_major": {
+   "4": 8,
+   "5": 361,
+   "6": 628,
+   "7": 1989,
+   "8": 2763,
+   "9": 6819,
+   "10": 11506,
+   "11": 21086,
+   "12": 33880,
+   "13": 15367
+  },
+  "ios_major": {
+   "8": 1,
+   "9": 3,
+   "10": 5,
+   "12": 84,
+   "13": 54,
+   "14": 187,
+   "15": 1387,
+   "16": 1943
+  }
+ },
+ "segments": [
+  {
+   "name": "Premium Android, Greater Jakarta",
+   "vertical": "Automotive \u00b7 Finance",
+   "rule": "Android phone, premium model tier, within 60 km of Jakarta",
+   "raw": 2243,
+   "deliverable": 2243,
+   "strict": 124,
+   "dropped_pct": 0.0,
+   "strict_dropped_pct": 94.5
+  },
+  {
+   "name": "Evening mobile users, Tokyo",
+   "vertical": "Travel \u00b7 CPG",
+   "rule": "Phone seen 18:00-23:59 local time, within 50 km of central Tokyo",
+   "raw": 2520,
+   "deliverable": 2520,
+   "strict": 604,
+   "dropped_pct": 0.0,
+   "strict_dropped_pct": 76.0
+  },
+  {
+   "name": "iPhone users, East and Southeast Asia",
+   "vertical": "Finance \u00b7 Travel \u00b7 Automotive",
+   "rule": "iOS phone, any country in the feed",
+   "raw": 2638,
+   "deliverable": 2633,
+   "strict": 1441,
+   "dropped_pct": 0.2,
+   "strict_dropped_pct": 45.4
+  },
+  {
+   "name": "Outdated Android (9 or older), SE Asia",
+   "vertical": "Telecom upgrades \u00b7 Financial inclusion",
+   "rule": "Android 9 or older in ID, PH, VN, TH, MY",
+   "raw": 5738,
+   "deliverable": 5733,
+   "strict": 2028,
+   "dropped_pct": 0.1,
+   "strict_dropped_pct": 64.7
+  },
+  {
+   "name": "Premium Android, Greater Seoul",
+   "vertical": "Automotive \u00b7 Finance",
+   "rule": "Android phone, premium tier, within 60 km of Seoul",
+   "raw": 1360,
+   "deliverable": 1360,
+   "strict": 70,
+   "dropped_pct": 0.0,
+   "strict_dropped_pct": 94.9
+  },
+  {
+   "name": "Late-night active (23:00-04:59 local)",
+   "vertical": "Food delivery \u00b7 Gaming \u00b7 CPG",
+   "rule": "Phone active between 23:00 and 04:59 local time",
+   "raw": 10425,
+   "deliverable": 10417,
+   "strict": 2438,
+   "dropped_pct": 0.1,
+   "strict_dropped_pct": 76.6
+  }
+ ],
+ "privacy": {
+  "k": 50,
+  "unique_ips": 100000,
+  "unique_ip_networks": 99916,
+  "raw_coordinates": 81354,
+  "geohash5_cells": 17218,
+  "final_cells": 773,
+  "rows_full_precision": 31360,
+  "rows_coarsened": 68571,
+  "rows_suppressed": 69,
+  "min_users_in_cell": 50
+ },
+ "samples": [
+  {
+   "user_hash": "981e44882fae5ba6",
+   "local_time": "2022-12-04 20:58",
+   "country": "MY",
+   "city": "Seremban",
+   "geo_cell": "w22r",
+   "ip_network": "3e87:a89b:bdc8::/48",
+   "device": "Samsung SM-A215U",
+   "os": "Android 12",
+   "tier": "mid",
+   "score": 100,
+   "flags": []
+  },
+  {
+   "user_hash": "13f6d1bc9d3104e9",
+   "local_time": "2022-12-31 12:55",
+   "country": "SG",
+   "city": "Singapore",
+   "geo_cell": "w21zt",
+   "ip_network": "4d75:8b68:14df::/48",
+   "device": "Samsung SM-A307FN",
+   "os": "Android 11",
+   "tier": "mid",
+   "score": 100,
+   "flags": []
+  },
+  {
+   "user_hash": "faa8a745553fe087",
+   "local_time": "2022-12-22 15:41",
+   "country": "TH",
+   "city": "Ratchaburi",
+   "geo_cell": "w4q",
+   "ip_network": "170.252.164.0/24",
+   "device": "Apple iPhone",
+   "os": "iOS 16",
+   "tier": "apple",
+   "score": 100,
+   "flags": []
+  },
+  {
+   "user_hash": "90621fb2e6ab852e",
+   "local_time": "2022-12-19 04:42",
+   "country": "TH",
+   "city": "Phitsanulok",
+   "geo_cell": "w4z",
+   "ip_network": "34.218.213.0/24",
+   "device": "Other Chromecast",
+   "os": "Android 12",
+   "tier": "non_phone",
+   "score": 90,
+   "flags": [
+    "non_phone_device"
+   ]
+  },
+  {
+   "user_hash": "ff2cf9b39d85e091",
+   "local_time": "2022-12-07 02:19",
+   "country": "ID",
+   "city": "Pematangsiantar",
+   "geo_cell": "w0w2y",
+   "ip_network": "55.143.171.0/24",
+   "device": "LG LM-X410.FGN",
+   "os": "Android 8",
+   "tier": "mid",
+   "score": 90,
+   "flags": [
+    "centroid_coordinate"
+   ]
+  }
+ ]
+}
