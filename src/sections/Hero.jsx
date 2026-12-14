@@ -51,7 +51,7 @@ export default function Hero() {
             ))}
           </ul>
         </div>
-        <p className="byline">Daniel Long · reproducible with one command, about six seconds.</p>
+        <p className="byline">Daniel Long · A Trustworthy Data Engineer</p>
       </div>
     </header>
   );
