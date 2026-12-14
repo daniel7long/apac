@@ -47,8 +47,8 @@ export default function App() {
       <footer className="footer">
         <div className="wrap">
           <p>
-            Daniel Long · AlikeAudience Data Analysis · every figure is computed from the supplied file by the pipeline in this
-            repository. The raw data is not published.
+            Daniel Long · AlikeAudience Data Analysis · every figure is computed from the supplied file by the pipeline. The raw data
+            is not published.
           </p>
         </div>
       </footer>

@@ -38,8 +38,8 @@ const decisions = [
     not: "Anonymising afterwards.",
   },
   {
-    t: "Aggregates only on the web",
-    why: "This site holds counts only. User-level Parquet and the raw CSV are never published.",
+    t: "Aggregates only in the published analysis",
+    why: "It holds counts only. User-level Parquet and the raw CSV are never published.",
     not: "Embedding the dataset in the page.",
   },
 ];
