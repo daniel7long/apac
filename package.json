@@ -1,0 +1,23 @@
+{
+  "name": "alikeaudience-data-test",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AlikeAudience Data Engineer skill test: pipeline, features, segments, quality flags, privacy and market coverage (Task 1) with rationale and next steps (Task 2).",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "pipeline": "python -I pipeline/run.py",
+    "test:pipeline": "python -I -m pytest -q -p no:cacheprovider pipeline/tests"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  },
+  "engines": { "node": ">=18" }
+}

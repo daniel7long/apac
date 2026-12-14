@@ -1,0 +1,6 @@
+pandas>=2.2
+pyarrow>=15
+reverse_geocoder>=1.5.1
+timezonefinder>=6.5
+user-agents>=2.2
+pytest>=8
