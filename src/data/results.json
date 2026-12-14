@@ -2501,7 +2501,6 @@
  "segments": [
   {
    "name": "Premium Android, Greater Jakarta",
-   "vertical": "Automotive \u00b7 Finance",
    "rule": "Android phone, premium model tier, within 60 km of Jakarta",
    "raw": 2243,
    "usable": 2243,
@@ -2511,7 +2510,6 @@
   },
   {
    "name": "Evening mobile users, Tokyo",
-   "vertical": "Travel \u00b7 CPG",
    "rule": "Phone seen 18:00-23:59 local time, within 50 km of central Tokyo",
    "raw": 2520,
    "usable": 2520,
@@ -2521,7 +2519,6 @@
   },
   {
    "name": "iPhone users, East and Southeast Asia",
-   "vertical": "Finance \u00b7 Travel \u00b7 Automotive",
    "rule": "iOS phone, any country in the feed",
    "raw": 2638,
    "usable": 2633,
@@ -2531,7 +2528,6 @@
   },
   {
    "name": "Outdated Android (9 or older), SE Asia",
-   "vertical": "Telecom upgrades \u00b7 Financial inclusion",
    "rule": "Android 9 or older in ID, PH, VN, TH, MY",
    "raw": 5738,
    "usable": 5733,
@@ -2541,7 +2537,6 @@
   },
   {
    "name": "Premium Android, Greater Seoul",
-   "vertical": "Automotive \u00b7 Finance",
    "rule": "Android phone, premium tier, within 60 km of Seoul",
    "raw": 1360,
    "usable": 1360,
@@ -2551,7 +2546,6 @@
   },
   {
    "name": "Late-night active (23:00-04:59 local)",
-   "vertical": "Food delivery \u00b7 Gaming \u00b7 CPG",
    "rule": "Phone active between 23:00 and 04:59 local time",
    "raw": 10425,
    "usable": 10417,
