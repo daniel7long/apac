@@ -10,7 +10,7 @@ const summary = [
 const decisions = [
   {
     t: "Pipeline before analysis",
-    why: "Segments feed downstream platforms, so errors propagate. Repeatable, tested transformations (34 unit tests) come first.",
+    why: "Derived features feed downstream systems, so errors propagate. Repeatable, tested transformations (34 unit tests) come first.",
     not: "A one-off notebook.",
   },
   {
@@ -52,7 +52,7 @@ const more = [
   { t: "Device database", d: "DeviceAtlas or 51Degrees give real model, release year and price, and would test the US-model anomaly.", tag: "Data" },
   { t: "Consent and source fields", d: "SDK or publisher plus consent string would make the privacy claims auditable.", tag: "Data" },
   { t: "Orchestration and tests", d: "Airflow or Dagster with dbt or Great Expectations; alert when a feed-level flag moves.", tag: "Tools" },
-  { t: "Warehouse execution", d: "Run the same logic as SQL in Snowflake, next to first-party data.", tag: "Tools" },
+  { t: "Warehouse execution", d: "Run the same logic as SQL in a warehouse such as Snowflake or BigQuery, next to the source data.", tag: "Tools" },
   { t: "Lookalike modelling", d: "Train on a seed audience, validate on held-out outcomes and report lift, not only size.", tag: "Tools" },
   { t: "Streaming", d: "A Kafka or Kinesis consumer that scores quality as each event arrives.", tag: "Tools" },
 ];
@@ -109,11 +109,11 @@ export default function TaskTwo() {
         ))}
       </div>
 
-      <h3 className="sub">Open questions for the team</h3>
+      <h3 className="sub">Open questions</h3>
       <ul className="plain asks">
         <li>Is the file real, sampled from production, or synthetic?</li>
         <li>Which identifiers does production carry besides the user id (MAID, hashed email, both)?</li>
-        <li>Which quality thresholds do downstream platforms enforce?</li>
+        <li>Which quality thresholds do downstream consumers of the data enforce?</li>
       </ul>
 
       <h3 className="sub">Limits</h3>
