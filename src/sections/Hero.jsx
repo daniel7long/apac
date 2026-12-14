@@ -15,7 +15,7 @@ export default function Hero() {
   ];
   const findings = [
     `Every row parses, and ${pct(usable, meta.rows, 0)} pass the row-level checks.`,
-    `Two feed-wide anomalies (unroutable IPs, US-carrier models seen in Asia) suggest the file is synthetic or scrambled.`,
+    `Two feed-wide anomalies (unroutable IPs, US-carrier models seen in Asia) are reported separately from row-level flags.`,
     `In local time, activity forms one daily curve that peaks at ${peak}:00. Japan and Indonesia hold ${jpid.toFixed(0)}% of the rows.`,
     `A k = ${privacy.k} location rule forces ${pct(privacy.rows_coarsened, meta.rows, 0)} of rows to a coarser cell.`,
   ];

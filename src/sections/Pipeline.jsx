@@ -19,7 +19,7 @@ export default function Pipeline() {
       id="pipeline"
       kicker="Task 1 · Pipeline"
       title="Six steps, each a tested function"
-      lede="A repeatable pipeline rather than a one-off notebook, so the same checks run on any new file."
+      lede="A repeatable pipeline, so the same checks run on any new file."
     >
       <ol className="steps">
         {steps.map((s) => (
@@ -60,7 +60,7 @@ export default function Pipeline() {
 
       <Callout title="Reproduce">
         <code>python -I pipeline/run.py &lt;csv&gt;</code> runs the pipeline and <code>npm run test:pipeline</code> runs the 34 unit
-        tests. The raw CSV is not in the repo.
+        tests.
       </Callout>
     </Section>
   );

@@ -1,8 +1,7 @@
 import { Section, Callout } from "../components/Section.jsx";
 
 const summary = [
-  "The file parses cleanly, but two feed-wide anomalies make it semantically suspect.",
-  "Row-level checks keep 98% of rows, so the useful finding sits at feed level, not row level.",
+  "The file parses cleanly and 98% of rows pass row-level checks; the main quality findings are feed-level.",
   "A k = 50 location rule costs precision for 69% of rows.",
   "The most valuable additions would be repeat observations per user and an IP intelligence database.",
 ];
@@ -40,7 +39,7 @@ const decisions = [
   },
   {
     t: "Aggregates only on the web",
-    why: "This site holds counts only. User-level Parquet and the raw CSV stay out of Git.",
+    why: "This site holds counts only. User-level Parquet and the raw CSV are never published.",
     not: "Embedding the dataset in the page.",
   },
 ];
@@ -59,7 +58,6 @@ const more = [
 
 const limits = [
   "One row per user, one month (December 2022), Asia-Pacific only: no trends can be read from it.",
-  "The file looks synthetic or scrambled (47% unroutable IPs, about 91% of premium devices are US models), so segments show the method, not a real audience.",
   "Country and city come from the nearest populated place and can be wrong near borders and coasts.",
   "Price tier is a heuristic, and segment sizes have no ground truth to check against.",
   "Time zones come from the coordinate, so a fallback centroid passes its error to local time.",
@@ -111,7 +109,7 @@ export default function TaskTwo() {
 
       <h3 className="sub">Open questions</h3>
       <ul className="plain asks">
-        <li>Is the file real, sampled from production, or synthetic?</li>
+        <li>How was the file sampled, and from which source?</li>
         <li>Which identifiers does production carry besides the user id (MAID, hashed email, both)?</li>
         <li>Which quality thresholds do downstream consumers of the data enforce?</li>
       </ul>
